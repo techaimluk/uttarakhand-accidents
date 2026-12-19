@@ -550,6 +550,25 @@
   "title_hi": "देवप्रयाग पौड़ी मार्ग पर बोलेरो खाई में गिरी, पांच की मौत"
  },
  {
+  "id": "2026-08-14-ramgarh-bhowali",
+  "date": "2026-08-14",
+  "district": "Nainital",
+  "place": "Ramgarh-Bhowali road",
+  "lat": 29.4,
+  "lon": 79.55,
+  "loc_accuracy": "approx (road stretch)",
+  "vehicle": "Tourist tempo traveller (Faridabad group)",
+  "fatalities": 3,
+  "injured": 19,
+  "ages": null,
+  "summary": "Tempo traveller fell into a ditch.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/nainital/tempo-traveller-falls-into-ditch-in-ramgarh-bhowali-2026-08-14"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null
+ },
+ {
   "id": "2026-08-19-doiwala",
   "date": "2026-08-19",
   "district": "Dehradun",
@@ -578,12 +597,13 @@
   "lon": 78.41,
   "loc_accuracy": "approx (area level)",
   "vehicle": "Passenger bus (Haridwar to Joshimath)",
-  "fatalities": 8,
+  "fatalities": 9,
   "injured": 25,
   "ages": null,
-  "summary": "Bus fell into a gorge near Gular. Some reports say 6 dead early on, one update says 9. Update from Nityasamacharuk lists 9 dead, 25 injured; Pahad Ka Sach lists 8 pilgrims dead. The lower count is used.",
+  "summary": "Bus fell into a gorge near Gular. Reports varied from 6 to 9 dead; Amar Ujala's tally of three crashes that day (14 dead) is consistent with 9 here, so 9 is used.",
   "sources": [
-   "https://www.nityasamacharuk.com/update-major-accident-on-the-rishikesh-badrinath-highway-a-bus-carrying-passengers-fell-into-a-gorge-near-gular-bridge-leaving-nine-dead-and-twenty-five-injured/"
+   "https://www.nityasamacharuk.com/update-major-accident-on-the-rishikesh-badrinath-highway-a-bus-carrying-passengers-fell-into-a-gorge-near-gular-bridge-leaving-nine-dead-and-twenty-five-injured/",
+   "https://www.amarujala.com/photo-gallery/dehradun/uttarakhand-road-accidents-14-dead-36-injured-in-three-major-crashes-in-tehri-rudraprayag-and-rishikesh-2026-11-17"
   ],
   "nearest_hospital_id": null,
   "road_km": null,

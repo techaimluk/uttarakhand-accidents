@@ -156,5 +156,12 @@
    "level": "major"
   }
  ],
- "helipads": []
+ "helipads": [
+  {
+   "id": "fti-haldwani",
+   "name": "FTI helipad, Haldwani (reported in a news item)",
+   "lat": 29.2,
+   "lon": 79.5
+  }
+ ]
 }

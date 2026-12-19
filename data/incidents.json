@@ -118,6 +118,30 @@
   "title_hi": "ऋषिकेश:लक्ष्मणझूला के पास खाई में गिरी कार 1 युवती की मौत 3 घायल"
  },
  {
+  "id": "2023-01-17-narendranagar-agarkhal",
+  "date": "2023-01-17",
+  "district": "Tehri Garhwal",
+  "place": "Agarkhal-Kusrela road near Saldogi, Narendranagar",
+  "lat": 30.19,
+  "lon": 78.33,
+  "loc_accuracy": "approx (village level)",
+  "vehicle": "Alto car",
+  "fatalities": 3,
+  "injured": null,
+  "ages": [
+   52,
+   37,
+   57
+  ],
+  "summary": "Car fell into a ditch; all three died at the scene.",
+  "sources": [
+   "https://www.nityasamacharuk.com/big-breaking-alto-car-fell-into-the-ditch-three-people-died-on-the-spot-watch-video/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "Big Breaking: खाई में गिरी ऑल्टो कार,तीन लोगों की मौके पर ही मौत,देखें वीडियो"
+ },
+ {
   "id": "2023-03-19-neelkanth-road",
   "date": "2023-03-19",
   "district": "Pauri Garhwal",
@@ -397,18 +421,62 @@
   "road_km": null
  },
  {
+  "id": "2026-04-23-bhiri-kakola",
+  "date": "2026-04-23",
+  "district": "Rudraprayag",
+  "place": "Bhiri-Kakola motor road",
+  "lat": 30.45,
+  "lon": 79.1,
+  "loc_accuracy": "approx (road level)",
+  "vehicle": "Car",
+  "fatalities": 3,
+  "injured": null,
+  "ages": [
+   30,
+   28,
+   35
+  ],
+  "summary": "Car went out of control and fell about 250 m into a gorge.",
+  "sources": [
+   "https://pahadkasach.in/161961-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "तेज रफ्तार कार खाई में गिरी, हादसे में तीन युवकों की मौत"
+ },
+ {
+  "id": "2026-04-28-dhari-nainital",
+  "date": "2026-04-28",
+  "district": "Nainital",
+  "place": "Dhari block",
+  "lat": 29.45,
+  "lon": 79.6,
+  "loc_accuracy": "approx (block level)",
+  "vehicle": "Bolero with tourists",
+  "fatalities": 4,
+  "injured": 4,
+  "ages": null,
+  "summary": "Bolero fell into a deep gorge. Taken first to Padampuri hospital, then referred to Bhimtal. More than 4 seriously injured (shown as 4).",
+  "sources": [
+   "https://pahadkasach.in/162459-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "पर्यटकों से भरी बोलेरो गहरी खाई में गिरी, चार लोगों की मौत, चार घायल"
+ },
+ {
   "id": "2026-05-21-nainital-car",
   "date": "2026-05-21",
   "district": "Nainital",
-  "place": "Nainital district (road not named in headline)",
-  "lat": 29.39,
-  "lon": 79.46,
-  "loc_accuracy": "approx (district headquarters used, place not named in the report; to refine)",
-  "vehicle": "Car",
+  "place": "Dhaila village, Sanatorium-Ratighat bypass road, Bhowali",
+  "lat": 29.4,
+  "lon": 79.51,
+  "loc_accuracy": "approx (village level)",
+  "vehicle": "Mahindra car, 5 occupants from Bareilly",
   "fatalities": 5,
   "injured": null,
   "ages": null,
-  "summary": "Car fell into a gorge.",
+  "summary": "Car lost control and fell into a deep gorge before hitting a tree. Two men, two women and a child died.",
   "sources": [
    "https://pahadkasach.in/165018-2/"
   ],
@@ -435,6 +503,31 @@
   "nearest_hospital_id": null,
   "road_km": null,
   "title_hi": "मसूरी: गहरी खाई में गिरी कार, चार लोगों की मौत"
+ },
+ {
+  "id": "2026-06-29-almora-lamgarh",
+  "date": "2026-06-29",
+  "district": "Almora",
+  "place": "Near Chaikhan, road to Begnia village, Lamgarh area",
+  "lat": 29.75,
+  "lon": 79.55,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car",
+  "fatalities": 4,
+  "injured": 2,
+  "ages": [
+   40,
+   35,
+   56,
+   50
+  ],
+  "summary": "Car fell into a ravine; four from Baliya village died. The two seriously injured were airlifted by helicopter to Haldwani (FTI helipad).",
+  "sources": [
+   "https://pahadkasach.in/167373-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "अल्मोड़ा: कार खाई में गिरी, चार लोगों की मौत, दो गंभीर रूप से घायल"
  },
  {
   "id": "2026-08-07-devprayag-bolero",
@@ -500,15 +593,20 @@
   "id": "2026-11-17-rudraprayag-bolero",
   "date": "2026-11-17",
   "district": "Rudraprayag",
-  "place": "Rudraprayag district (road not named in headline)",
-  "lat": 30.28,
-  "lon": 78.98,
-  "loc_accuracy": "approx (district headquarters used, place not named in the report; to refine)",
-  "vehicle": "Bolero",
+  "place": "Bansawada-Mohankhal road, Pokhri area",
+  "lat": 30.33,
+  "lon": 79.07,
+  "loc_accuracy": "approx (road stretch)",
+  "vehicle": "Bolero, about 9-10 people",
   "fatalities": 4,
   "injured": 6,
-  "ages": null,
-  "summary": "Bolero fell into a gorge.",
+  "ages": [
+   60,
+   40,
+   42,
+   70
+  ],
+  "summary": "Bolero fell into a gorge on the road to Ransi. Four injured were referred to a higher centre after first aid.",
   "sources": [
    "https://pahadkasach.in/rudr/"
   ],
@@ -540,15 +638,15 @@
   "id": "2026-12-12-chamoli-wedding",
   "date": "2026-12-12",
   "district": "Chamoli",
-  "place": "Chamoli district (road not named in headline)",
-  "lat": 30.4,
-  "lon": 79.32,
-  "loc_accuracy": "approx (district headquarters used, place not named in the report; to refine)",
-  "vehicle": "Vehicle returning from wedding",
+  "place": "Pagna village, Nijmula valley",
+  "lat": 30.3,
+  "lon": 79.35,
+  "loc_accuracy": "approx (valley level)",
+  "vehicle": "Bolero jeep (wedding party)",
   "fatalities": 6,
-  "injured": null,
+  "injured": 6,
   "ages": null,
-  "summary": "Bridegroom among 6 killed on return from wedding.",
+  "summary": "Bolero carrying a wedding party lost control and fell into a deep gorge; the groom was among 6 killed. Chief Minister ordered treatment and airlift of critical patients.",
   "sources": [
    "https://pahadkasach.in/178492-2/"
   ],

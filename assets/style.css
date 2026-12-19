@@ -19,3 +19,6 @@ table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(-
 th,td{padding:10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);background:#f0f3f6}tbody tr{cursor:pointer}tbody tr:hover{background:#f6fafa}
 a{color:var(--blue)}footer{padding:22px;text-align:center;color:var(--mut);font-size:13px}.leaflet-container{font:inherit}
 @media(max-width:900px){.split{grid-template-columns:1fr}.right{position:static;order:-1}#map{height:55vh}}
+.hico{width:100%;height:100%;border-radius:4px;color:#fff;font-weight:700;text-align:center;line-height:1;box-shadow:0 1px 3px #0006}
+.hico.major{background:#1c64c8;font-size:18px;line-height:20px;border:2px solid #fff}.hico.prim{background:#fff;color:#e08a00;border:2px solid #e08a00;font-size:13px;line-height:11px;border-radius:50%}
+.dlabel{font-size:11px;color:#6b7a88;text-align:center;font-weight:600;letter-spacing:.5px;text-transform:uppercase;text-shadow:0 0 3px #fff}.tlabel{font-size:11px;color:#222;text-shadow:0 0 3px #fff,0 0 3px #fff}

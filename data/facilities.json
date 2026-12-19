@@ -1,9 +1,90 @@
-{"note":"Approximate coordinates, to be replaced by verified OpenStreetMap / government data.","hospitals":[
- {"id":"aiims-rishikesh","name":"AIIMS Rishikesh","lat":30.0869,"lon":78.2676},
- {"id":"doon-dh","name":"Doon Hospital, Dehradun","lat":30.3256,"lon":78.0437},
- {"id":"srinagar-base","name":"Base Hospital, Srinagar Garhwal","lat":30.2230,"lon":78.7830},
- {"id":"pauri-dh","name":"District Hospital, Pauri","lat":30.1480,"lon":78.7770},
- {"id":"rudraprayag-dh","name":"District Hospital, Rudraprayag","lat":30.2844,"lon":78.9810},
- {"id":"almora-dh","name":"District Hospital, Almora","lat":29.5971,"lon":79.6591},
- {"id":"haldwani-stmc","name":"Sushila Tiwari Hospital, Haldwani","lat":29.2183,"lon":79.5130}],
- "helipads":[]}
+{
+ "note": "Approximate coordinates, to be replaced by verified OpenStreetMap / government data.",
+ "hospitals": [
+  {
+   "id": "aiims-rishikesh",
+   "name": "AIIMS Rishikesh",
+   "lat": 30.0869,
+   "lon": 78.2676
+  },
+  {
+   "id": "doon-dh",
+   "name": "Doon Hospital, Dehradun",
+   "lat": 30.3256,
+   "lon": 78.0437
+  },
+  {
+   "id": "srinagar-base",
+   "name": "Base Hospital, Srinagar Garhwal",
+   "lat": 30.223,
+   "lon": 78.783
+  },
+  {
+   "id": "pauri-dh",
+   "name": "District Hospital, Pauri",
+   "lat": 30.148,
+   "lon": 78.777
+  },
+  {
+   "id": "rudraprayag-dh",
+   "name": "District Hospital, Rudraprayag",
+   "lat": 30.2844,
+   "lon": 78.981
+  },
+  {
+   "id": "almora-dh",
+   "name": "District Hospital, Almora",
+   "lat": 29.5971,
+   "lon": 79.6591
+  },
+  {
+   "id": "haldwani-stmc",
+   "name": "Sushila Tiwari Hospital, Haldwani",
+   "lat": 29.2183,
+   "lon": 79.513
+  },
+  {
+   "id": "vikasnagar-chc",
+   "name": "CHC Vikasnagar",
+   "lat": 30.47,
+   "lon": 77.77
+  },
+  {
+   "id": "tanakpur-chc",
+   "name": "CHC Tanakpur",
+   "lat": 29.07,
+   "lon": 79.91
+  },
+  {
+   "id": "joshimath-chc",
+   "name": "Joshimath hospital",
+   "lat": 30.55,
+   "lon": 79.56
+  },
+  {
+   "id": "munsiyari-chc",
+   "name": "CHC Munsiyari",
+   "lat": 30.06,
+   "lon": 80.23
+  },
+  {
+   "id": "pithoragarh-dh",
+   "name": "District Hospital, Pithoragarh",
+   "lat": 29.58,
+   "lon": 80.21
+  },
+  {
+   "id": "tehri-dh",
+   "name": "District Hospital, Tehri",
+   "lat": 30.38,
+   "lon": 78.43
+  },
+  {
+   "id": "champawat-dh",
+   "name": "District Hospital, Champawat",
+   "lat": 29.34,
+   "lon": 80.09
+  }
+ ],
+ "helipads": []
+}

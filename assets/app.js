@@ -2,8 +2,7 @@ const km=(a,b,c,d)=>{const r=x=>x*Math.PI/180,h=Math.sin(r(c-a)/2)**2+Math.cos(r
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>/^https:\/\//.test(u)?u:"#";
 Promise.all([fetch("data/incidents.json").then(r=>r.json()),fetch("data/facilities.json").then(r=>r.json())]).then(([inc,fac])=>{
- const map=L.map("map",{zoomControl:true,attributionControl:true,minZoom:7,maxZoom:12,zoomSnap:0.25,zoomDelta:0.5}).setView([30.1,79.2],8);
- map.attributionControl.addAttribution("Boundaries: Government of India depiction, dataset udit-001/india-maps-data");
+ const map=L.map("map",{zoomControl:true,attributionControl:false,minZoom:7,maxZoom:12,zoomSnap:0.25,zoomDelta:0.5}).setView([30.1,79.2],8);
  const deaths={};inc.forEach(i=>deaths[i.district]=(deaths[i.district]||0)+i.fatalities);
  fetch("data/uttarakhand-districts.geojson").then(r=>r.json()).then(g=>{
   const layer=L.geoJSON(g,{style:{color:"#8fb0c6",weight:1.2,fillColor:"#24394a",fillOpacity:1},

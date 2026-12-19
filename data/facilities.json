@@ -1,0 +1,9 @@
+{"note":"Approximate coordinates, to be replaced by verified OpenStreetMap / government data.","hospitals":[
+ {"id":"aiims-rishikesh","name":"AIIMS Rishikesh","lat":30.0869,"lon":78.2676},
+ {"id":"doon-dh","name":"Doon Hospital, Dehradun","lat":30.3256,"lon":78.0437},
+ {"id":"srinagar-base","name":"Base Hospital, Srinagar Garhwal","lat":30.2230,"lon":78.7830},
+ {"id":"pauri-dh","name":"District Hospital, Pauri","lat":30.1480,"lon":78.7770},
+ {"id":"rudraprayag-dh","name":"District Hospital, Rudraprayag","lat":30.2844,"lon":78.9810},
+ {"id":"almora-dh","name":"District Hospital, Almora","lat":29.5971,"lon":79.6591},
+ {"id":"haldwani-stmc","name":"Sushila Tiwari Hospital, Haldwani","lat":29.2183,"lon":79.5130}],
+ "helipads":[]}

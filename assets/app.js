@@ -2,8 +2,14 @@ const km=(a,b,c,d)=>{const r=x=>x*Math.PI/180,h=Math.sin(r(c-a)/2)**2+Math.cos(r
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>/^https:\/\//.test(u)?u:"#";
 Promise.all([fetch("data/incidents.json").then(r=>r.json()),fetch("data/facilities.json").then(r=>r.json())]).then(([inc,fac])=>{
- const map=L.map("map").setView([30.1,79.0],8);
- L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap contributors",maxZoom:18}).addTo(map);
+ const map=L.map("map",{zoomControl:true,attributionControl:true,minZoom:7,maxZoom:12}).setView([30.1,79.2],8);
+ map.attributionControl.addAttribution("Boundaries: Government of India depiction, dataset udit-001/india-maps-data");
+ const deaths={};inc.forEach(i=>deaths[i.district]=(deaths[i.district]||0)+i.fatalities);
+ fetch("data/uttarakhand-districts.geojson").then(r=>r.json()).then(g=>{
+  const layer=L.geoJSON(g,{style:{color:"#5b7a8f",weight:1,fillColor:"#1c2b38",fillOpacity:1},
+   onEachFeature:(f,l)=>l.bindTooltip(esc(f.properties.district)+": "+(deaths[f.properties.district]||0)+" deaths recorded",{sticky:true})}).addTo(map);
+  layer.bringToBack();map.fitBounds(layer.getBounds());map.setMaxBounds(layer.getBounds().pad(0.15));
+ });
  L.heatLayer(inc.map(i=>[i.lat,i.lon,Math.min(1,i.fatalities/10)]),{radius:35,blur:25}).addTo(map);
  fac.hospitals.forEach(h=>L.circleMarker([h.lat,h.lon],{radius:5,color:"#2fbf9b"}).bindTooltip(h.name).addTo(map));
  fac.helipads.forEach(h=>L.circleMarker([h.lat,h.lon],{radius:5,color:"#f5a623"}).bindTooltip("Helipad: "+h.name).addTo(map));

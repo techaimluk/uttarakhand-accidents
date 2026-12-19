@@ -98,6 +98,62 @@
    "lat": 29.34,
    "lon": 80.09,
    "level": "major"
+  },
+  {
+   "id": "gopeshwar-dh",
+   "name": "District Hospital, Chamoli (Gopeshwar)",
+   "lat": 30.41,
+   "lon": 79.32,
+   "level": "major"
+  },
+  {
+   "id": "uttarkashi-dh",
+   "name": "District Hospital, Uttarkashi",
+   "lat": 30.73,
+   "lon": 78.44,
+   "level": "major"
+  },
+  {
+   "id": "coronation-ddn",
+   "name": "Coronation Hospital, Dehradun",
+   "lat": 30.32,
+   "lon": 78.03,
+   "level": "major"
+  },
+  {
+   "id": "jollygrant",
+   "name": "Himalayan Hospital, Jolly Grant",
+   "lat": 30.18,
+   "lon": 78.18,
+   "level": "major"
+  },
+  {
+   "id": "haridwar-dh",
+   "name": "District Hospital, Haridwar",
+   "lat": 29.95,
+   "lon": 78.16,
+   "level": "major"
+  },
+  {
+   "id": "nainital-bdp",
+   "name": "B.D. Pandey Hospital, Nainital",
+   "lat": 29.39,
+   "lon": 79.46,
+   "level": "major"
+  },
+  {
+   "id": "kotdwar-base",
+   "name": "Base Hospital, Kotdwar",
+   "lat": 29.75,
+   "lon": 78.52,
+   "level": "major"
+  },
+  {
+   "id": "bageshwar-dh",
+   "name": "District Hospital, Bageshwar",
+   "lat": 29.84,
+   "lon": 79.77,
+   "level": "major"
   }
  ],
  "helipads": []

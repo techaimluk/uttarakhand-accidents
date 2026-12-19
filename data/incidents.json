@@ -38,6 +38,26 @@
   "road_km": null
  },
  {
+  "id": "2022-05-08-totaghati",
+  "date": "2022-05-08",
+  "district": "Tehri Garhwal",
+  "place": "Totaghati, Rishikesh-Badrinath road",
+  "lat": 30.07,
+  "lon": 78.43,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car",
+  "fatalities": 5,
+  "injured": null,
+  "ages": null,
+  "summary": "Car fell into a gorge, five killed on the spot.",
+  "sources": [
+   "https://www.nityasamacharuk.com/traumatic-accident-car-fell-into-a-ditch-on-rishikesh-badrinath-road/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "दर्दनाक हादसा:ऋषिकेश-बद्रीनाथ मार्ग पर टोटाघाटी के पास खाई में गिरी कार,5 लोगों की मौके पर ही मौत…"
+ },
+ {
   "id": "2022-10-04-pauri-simdi",
   "date": "2022-10-04",
   "district": "Pauri Garhwal",
@@ -78,6 +98,46 @@
   "road_km": null
  },
  {
+  "id": "2022-12-03-laxman-jhula",
+  "date": "2022-12-03",
+  "district": "Pauri Garhwal",
+  "place": "Near Laxman Jhula",
+  "lat": 30.13,
+  "lon": 78.33,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car",
+  "fatalities": 1,
+  "injured": 3,
+  "ages": null,
+  "summary": "Car fell into a gorge.",
+  "sources": [
+   "https://www.nityasamacharuk.com/rishikesh-car-fell-into-a-ditch-near-laxmanjhula-1-girl-killed-3-injured/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "ऋषिकेश:लक्ष्मणझूला के पास खाई में गिरी कार 1 युवती की मौत 3 घायल"
+ },
+ {
+  "id": "2023-03-19-neelkanth-road",
+  "date": "2023-03-19",
+  "district": "Pauri Garhwal",
+  "place": "Neelkanth Mahadev road",
+  "lat": 30.11,
+  "lon": 78.33,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Pilgrim vehicle",
+  "fatalities": 3,
+  "injured": 10,
+  "ages": null,
+  "summary": "Vehicle bound for Neelkanth fell into a gorge; 10 in serious condition.",
+  "sources": [
+   "https://www.nityasamacharuk.com/vehicle-going-for-neelkanth-darshan-fell-into-the-ditch-3-people-died-condition-of-10-critical/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "नीलकंठ दर्शन के लिए जा रहा वाहन खाई में गिरा 3 लोगों की हुई मौत,10 की हालत गंभीर"
+ },
+ {
   "id": "2023-06-22-pithoragarh-munsiyari",
   "date": "2023-06-22",
   "district": "Pithoragarh",
@@ -105,6 +165,66 @@
   ],
   "nearest_hospital_id": "munsiyari-chc",
   "road_km": null
+ },
+ {
+  "id": "2023-10-01-brahmpuri",
+  "date": "2023-10-01",
+  "district": "Dehradun",
+  "place": "Near Brahmpuri, Rishikesh",
+  "lat": 30.1,
+  "lon": 78.28,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Bus and Bolero",
+  "fatalities": 2,
+  "injured": 7,
+  "ages": null,
+  "summary": "Head-on collision of a bus and a Bolero.",
+  "sources": [
+   "https://www.nityasamacharuk.com/accedent-head-on-collision-between-bus-and-bolero-near-brahmapuri-bolero-blown-to-pieces-8-injured-1-dead/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "Accedent:ब्रह्मपुरी के पास बस और बोलेरो की हुई आमने सामने की टक्कर,बोलेरो के उड़े परखच्चे,7 घायल 2 की मौत"
+ },
+ {
+  "id": "2024-01-08-chila-road",
+  "date": "2024-01-08",
+  "district": "Haridwar",
+  "place": "Chila road (Rajaji area)",
+  "lat": 29.98,
+  "lon": 78.21,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Vehicle",
+  "fatalities": 4,
+  "injured": 4,
+  "ages": null,
+  "summary": "Two forest rangers among four killed; one person missing.",
+  "sources": [
+   "https://www.nityasamacharuk.com/rishikesh-major-accident-on-chilla-road-four-including-two-rangers-killed-four-injured-one-missing/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "ऋषिकेश:चीला मार्ग पर हुआ बड़ा हादसा,दो रेंजर सहित चार की मौत,चार घायल,एक लापता!"
+ },
+ {
+  "id": "2024-03-27-kunwawala",
+  "date": "2024-03-27",
+  "district": "Dehradun",
+  "place": "Near Kunwawala",
+  "lat": 30.22,
+  "lon": 78.1,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Road crash",
+  "fatalities": 3,
+  "injured": 5,
+  "ages": null,
+  "summary": "Three killed, five injured.",
+  "sources": [
+   "https://www.nityasamacharuk.com/breakingkunwawala-ke-pa/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "ब्रेकिंग:कुंवावाला के पास सड़क हादसा,तीन लोगों की मौत,5 घायल,देखें सूची"
  },
  {
   "id": "2024-11-04-almora-marchula",
@@ -171,6 +291,26 @@
   "road_km": null
  },
  {
+  "id": "2025-03-31-tehri-chamba-koti",
+  "date": "2025-03-31",
+  "district": "Tehri Garhwal",
+  "place": "Chamba-Koti Colony road",
+  "lat": 30.34,
+  "lon": 78.38,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car",
+  "fatalities": 3,
+  "injured": null,
+  "ages": null,
+  "summary": "Rishikesh teacher among three killed.",
+  "sources": [
+   "https://www.nityasamacharuk.com/three-deaths-including-a-teacher-resident-of-kararushesh/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "चम्बा कोटी कालोनी रोड पर खाई में गिरी कार,ऋषिकेश निवासी शिक्षक सहित तीन की मौत"
+ },
+ {
   "id": "2025-06-26-rudraprayag-alaknanda",
   "date": "2025-06-26",
   "district": "Rudraprayag",
@@ -210,6 +350,26 @@
   "road_km": null
  },
  {
+  "id": "2025-10-23-pavki-devi",
+  "date": "2025-10-23",
+  "district": "Tehri Garhwal",
+  "place": "Near Pavki Devi, Rishikesh area",
+  "lat": 30.12,
+  "lon": 78.34,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Scorpio",
+  "fatalities": 3,
+  "injured": 2,
+  "ages": null,
+  "summary": "Three young men from Rishikesh killed on way to a wedding.",
+  "sources": [
+   "https://www.nityasamacharuk.com/a-scorpio-car-fell-into-a-ditch-near-pavki-devi-killing-three-youths-from-rishikesh-and-injuring-two-others-who-were-on-their-way-to-attend-a-wedding/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "पावकी देवी के पास स्कॉर्पियो खाई में गिरी, ऋषिकेश के तीन युवकों की मौत दो घायल, शादी समारोह में शामिल होने जा रहे थे सभी"
+ },
+ {
   "id": "2026-04-23-tehri-chamba-nail",
   "date": "2026-04-23",
   "district": "Tehri Garhwal",
@@ -235,5 +395,165 @@
   ],
   "nearest_hospital_id": "tehri-dh",
   "road_km": null
+ },
+ {
+  "id": "2026-05-21-nainital-car",
+  "date": "2026-05-21",
+  "district": "Nainital",
+  "place": "Nainital district (road not named in headline)",
+  "lat": 29.39,
+  "lon": 79.46,
+  "loc_accuracy": "approx (district headquarters used, place not named in the report; to refine)",
+  "vehicle": "Car",
+  "fatalities": 5,
+  "injured": null,
+  "ages": null,
+  "summary": "Car fell into a gorge.",
+  "sources": [
+   "https://pahadkasach.in/165018-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "नैनीताल: कार खाई में गिरी, हादसे में पांच लोगों की मौत"
+ },
+ {
+  "id": "2026-06-10-mussoorie-car",
+  "date": "2026-06-10",
+  "district": "Dehradun",
+  "place": "Mussoorie area",
+  "lat": 30.46,
+  "lon": 78.07,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car",
+  "fatalities": 4,
+  "injured": null,
+  "ages": null,
+  "summary": "Car fell into a deep gorge.",
+  "sources": [
+   "https://pahadkasach.in/166458-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "मसूरी: गहरी खाई में गिरी कार, चार लोगों की मौत"
+ },
+ {
+  "id": "2026-08-07-devprayag-bolero",
+  "date": "2026-08-07",
+  "district": "Tehri Garhwal",
+  "place": "Devprayag-Pauri road",
+  "lat": 30.14,
+  "lon": 78.6,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Bolero",
+  "fatalities": 5,
+  "injured": null,
+  "ages": null,
+  "summary": "Bolero fell into a gorge.",
+  "sources": [
+   "https://pahadkasach.in/170715-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "देवप्रयाग पौड़ी मार्ग पर बोलेरो खाई में गिरी, पांच की मौत"
+ },
+ {
+  "id": "2026-08-19-doiwala",
+  "date": "2026-08-19",
+  "district": "Dehradun",
+  "place": "Doiwala",
+  "lat": 30.18,
+  "lon": 78.12,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Road crash",
+  "fatalities": 4,
+  "injured": null,
+  "ages": null,
+  "summary": "Four killed, three seriously injured.",
+  "sources": [
+   "https://pahadkasach.in/171954-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "डोईवाला में सड़क हादसा, चार लोगों की मौत, 3 गंभीर घायल"
+ },
+ {
+  "id": "2026-11-17-gular-bus",
+  "date": "2026-11-17",
+  "district": "Tehri Garhwal",
+  "place": "Gular, Rishikesh-Badrinath highway",
+  "lat": 30.07,
+  "lon": 78.41,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Passenger bus (Haridwar to Joshimath)",
+  "fatalities": 8,
+  "injured": 25,
+  "ages": null,
+  "summary": "Bus fell into a gorge near Gular. Some reports say 6 dead early on, one update says 9. Update from Nityasamacharuk lists 9 dead, 25 injured; Pahad Ka Sach lists 8 pilgrims dead. The lower count is used.",
+  "sources": [
+   "https://www.nityasamacharuk.com/update-major-accident-on-the-rishikesh-badrinath-highway-a-bus-carrying-passengers-fell-into-a-gorge-near-gular-bridge-leaving-nine-dead-and-twenty-five-injured/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "Update ऋषिकेश-बदरीनाथ हाईवे पर भीषण हादसा: गूलर पुल के पास खाई में गिरी यात्रियों से भरी बस, 9 की मौत, 25 घायल"
+ },
+ {
+  "id": "2026-11-17-rudraprayag-bolero",
+  "date": "2026-11-17",
+  "district": "Rudraprayag",
+  "place": "Rudraprayag district (road not named in headline)",
+  "lat": 30.28,
+  "lon": 78.98,
+  "loc_accuracy": "approx (district headquarters used, place not named in the report; to refine)",
+  "vehicle": "Bolero",
+  "fatalities": 4,
+  "injured": 6,
+  "ages": null,
+  "summary": "Bolero fell into a gorge.",
+  "sources": [
+   "https://pahadkasach.in/rudr/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "रुद्रप्रयाग: बोलेरो वाहन खाई में गिरा, 4 लोगों की मौत, 6 लोग घायल"
+ },
+ {
+  "id": "2026-11-28-pauri-rikhnikhal",
+  "date": "2026-11-28",
+  "district": "Pauri Garhwal",
+  "place": "Rikhnikhal block",
+  "lat": 29.85,
+  "lon": 78.8,
+  "loc_accuracy": "approx (block level)",
+  "vehicle": "Vehicle",
+  "fatalities": 7,
+  "injured": null,
+  "ages": null,
+  "summary": "Six women among 7 killed.",
+  "sources": [
+   "https://pahadkasach.in/177799-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "पौड़ी: रिखणीखाल में बड़ा सड़क हादसा, 6 महिलाओं सहित 7 लोगों की मौत"
+ },
+ {
+  "id": "2026-12-12-chamoli-wedding",
+  "date": "2026-12-12",
+  "district": "Chamoli",
+  "place": "Chamoli district (road not named in headline)",
+  "lat": 30.4,
+  "lon": 79.32,
+  "loc_accuracy": "approx (district headquarters used, place not named in the report; to refine)",
+  "vehicle": "Vehicle returning from wedding",
+  "fatalities": 6,
+  "injured": null,
+  "ages": null,
+  "summary": "Bridegroom among 6 killed on return from wedding.",
+  "sources": [
+   "https://pahadkasach.in/178492-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null,
+  "title_hi": "चमोली में दर्दनाक सड़क हादसा, बारात लेकर लौट रहे दूल्हा समेत 6 की मौत"
  }
 ]

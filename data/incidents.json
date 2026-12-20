@@ -1,5 +1,52 @@
 [
  {
+  "id": "2018-07-01-pauri-dhumakot",
+  "date": "2018-07-01",
+  "district": "Pauri Garhwal",
+  "place": "Pipali-Bhoan road (Dhumakot area)",
+  "lat": 29.85,
+  "lon": 78.9,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "28-seater private bus carrying about 50",
+  "fatalities": 47,
+  "injured": null,
+  "ages": null,
+  "summary": "Bus skidded off a steep road into a 200 ft gorge (45 died at the scene, 2 later in hospital). Overloading reported on local TV; cause not officially determined.",
+  "sources": [
+   "http://www.xinhuanet.com/english/2018-07/01/c_137293620.htm"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null
+ },
+ {
+  "id": "2018-07-19-tehri-kirgani",
+  "date": "2018-07-19",
+  "district": "Tehri Garhwal",
+  "place": "Kirgani, near Chamba",
+  "lat": 30.31,
+  "lon": 78.38,
+  "loc_accuracy": "approx (village level)",
+  "vehicle": "Uttarakhand Transport Corporation bus, 31 passengers",
+  "fatalities": 14,
+  "injured": 17,
+  "ages": [
+   26,
+   3,
+   70,
+   60,
+   43,
+   43,
+   32
+  ],
+  "summary": "Bus from Barkot fell into a 200 m gorge. Eleven critically injured were airlifted; four went by ambulance to AIIMS Rishikesh. Ages known for 7 of 14.",
+  "sources": [
+   "https://www.thestatesman.com/india/uttarakhand-accident-14-killed-17-injured-as-bus-falls-in-gorge-near-tehri-1502663082.html",
+   "https://www.onmanorama.com/news/india/2018/07/19/14-killed-17-injured-bus-falls-gorge-uttarakhand.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null
+ },
+ {
   "id": "2021-10-31-chakrata-bayala",
   "date": "2021-10-31",
   "district": "Dehradun",
@@ -56,6 +103,25 @@
   "nearest_hospital_id": null,
   "road_km": null,
   "title_hi": "दर्दनाक हादसा:ऋषिकेश-बद्रीनाथ मार्ग पर टोटाघाटी के पास खाई में गिरी कार,5 लोगों की मौके पर ही मौत…"
+ },
+ {
+  "id": "2022-06-05-uttarkashi-damta",
+  "date": "2022-06-05",
+  "district": "Uttarkashi",
+  "place": "Near Rikhavu khad, Yamunotri road (Damta area)",
+  "lat": 30.8,
+  "lon": 78.2,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Pilgrim bus from Panna, Madhya Pradesh, 30 on board",
+  "fatalities": 26,
+  "injured": 4,
+  "ages": null,
+  "summary": "Bus fell into a deep gorge on the way to Yamunotri. Date inferred as Sunday 5 June 2022 from a report published 6 June.",
+  "sources": [
+   "https://www.deccanherald.com/india/uttarkashi-bus-accident-death-toll-rises-to-26-rescue-operations-conclude-1115678.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null
  },
  {
   "id": "2022-10-04-pauri-simdi",

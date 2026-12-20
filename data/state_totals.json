@@ -1,1 +1,14 @@
-{"source":"Statewide road deaths as listed on the Uttarakhand Transport Department page (MoRTH-based); 2024 from a secondary site and not yet verified","deaths":{"2021":820,"2022":1042,"2023":1054,"2024":1090}}
+{
+ "source": "Statewide road deaths as listed on the Uttarakhand Transport Department page (MoRTH-based) for 2016-2023; 2024 from a secondary site and not yet verified",
+ "deaths": {
+  "2016": 962,
+  "2017": 942,
+  "2018": 1047,
+  "2019": 867,
+  "2020": 674,
+  "2021": 820,
+  "2022": 1042,
+  "2023": 1054,
+  "2024": 1090
+ }
+}

@@ -10,3 +10,8 @@ Static site (GitHub Pages). No external map or CDN dependencies.
 Boundaries follow the Government of India depiction. Replace `data/uttarakhand-districts.geojson` with the Survey of India file before official use.
 
 - `tools/roaddist.py` fills `road_km` / `road_min` (and `_primary` variants) using the public OSRM router. Run after adding incidents. Distances are estimates from the nearest road to an approximate crash point.
+
+## Instructions for the daily update run
+- Include road crashes with at least one death, and also non-fatal crashes with 5 or more people injured (they feed the "Major accidents" tab; `fatalities` may be 0).
+- After adding incidents, run `python3 -I tools/roaddist.py` to fill road distances (needs router.project-osrm.org; skip and report if unreachable).
+- Never invent values: use null for anything the article does not state.

@@ -8,13 +8,13 @@ function bars(el,items){const mx=Math.max(1,...items.map(i=>i.v));
  el.querySelectorAll(".bar.click").forEach(b=>b.addEventListener("click",()=>{const was=b.classList.contains("sel");document.querySelectorAll(".bar.sel").forEach(x=>x.classList.remove("sel"));if(was){clearAll();return}b.classList.add("sel");items[b.dataset.n].pick()}));}
 Promise.all(["incidents","facilities","state_totals","towns","roads"].map(n=>fetch(`data/${n}.json`).then(r=>r.json()))).then(([all,fac,tot,towns,roads])=>{
  const map=L.map("map",{attributionControl:false,minZoom:7,maxZoom:12,zoomSnap:0.1,zoomDelta:0.5}).setView([30.1,79.2],8);
- let stateBounds=null;const distLayers={};let deaths={};let mode="fatal";
+ let stateBounds=null;const distLayers={};let deaths={};let mode="fatal";let terrain=false,roadsLayer=null,terrainLayer=null;
  const shade=d=>{const v=deaths[d]||0;return v>=30?"#f4b183":v>=15?"#f8cfa8":v>0?"#fbe6cf":"#f4f1e8"};
- const baseFor=d=>({color:"#7a8b99",weight:1.2,fillColor:shade(d),fillOpacity:1});
+ const baseFor=d=>terrain?{color:"#26323b",weight:1.4,fillColor:"#000",fillOpacity:0}:{color:"#7a8b99",weight:1.2,fillColor:shade(d),fillOpacity:1};
  fetch("data/uttarakhand-districts.geojson").then(r=>r.json()).then(g=>{
   const layer=L.geoJSON(g,{style:f=>baseFor(f.properties.district),onEachFeature:(f,l)=>{distLayers[f.properties.district]=l;l.bindTooltip(()=>esc(f.properties.district)+": "+(deaths[f.properties.district]||0)+(mode==="fatal"?" deaths recorded":" casualties recorded"),{sticky:true})}}).addTo(map);
   layer.bringToBack();
-  L.geoJSON(roads,{style:{color:"#9a8f7a",weight:2,opacity:.8},interactive:false}).addTo(map);
+  roadsLayer=L.geoJSON(roads,{style:{color:"#9a8f7a",weight:2,opacity:.8},interactive:false}).addTo(map);
   Object.entries(distLayers).forEach(([d,l])=>L.marker(l.getBounds().getCenter(),{interactive:false,icon:L.divIcon({className:"dlabel",html:esc(d),iconSize:[90,14],iconAnchor:[45,7]})}).addTo(map));
   towns.forEach(t=>{L.circleMarker([t.lat,t.lon],{radius:2.5,color:"#333",fillColor:"#333",fillOpacity:1,weight:1,interactive:false}).addTo(map);L.marker([t.lat,t.lon],{interactive:false,icon:L.divIcon({className:"tlabel",html:esc(t.n),iconSize:[70,12],iconAnchor:[-4,6]})}).addTo(map)});
   stateBounds=layer.getBounds();map.setMaxBounds(stateBounds.pad(0.1));
@@ -40,9 +40,16 @@ Promise.all(["incidents","facilities","state_totals","towns","roads"].map(n=>fet
   t+=big?`<span class="warn">A crash this size needs a major hospital. A primary centre cannot treat many critical casualties. It could still stabilise patients, so equipping it with trauma first aid, oxygen and an ambulance would help this area.</span>`:`A primary centre with stabilising care could help in a crash of this size.`;
   $("detail").innerHTML=t}
  function showYear(y){reset();const list=inc.filter(i=>i.date.startsWith(y));Object.values(marks).forEach(m=>m.setStyle({opacity:.15,fillOpacity:.1}));list.forEach(i=>{marks[i.id].setStyle({opacity:1,fillOpacity:1});L.circle([i.lat,i.lon],{radius:5000,color:"#c92a2a",weight:2,fillOpacity:.1}).addTo(hl)});map.flyToBounds(stateBounds,{duration:.6});$("detail").innerHTML=`<b>${y}</b>: ${list.length} incidents, ${list.reduce((a,i)=>a+i.fatalities,0)} killed, ${list.reduce((a,i)=>a+(i.injured||0),0)} injured recorded. Click a crash for hospital details.`}
- function showDistrict(d){reset();const l=distLayers[d];if(l){l.setStyle({fillColor:"#d7efec",color:"#0b7a75",weight:3});map.flyToBounds(l.getBounds().pad(0.1),{duration:.7})}const list=inc.filter(i=>i.district===d);$("detail").innerHTML=`<b>${esc(d)}</b>: ${list.length} incidents, ${list.reduce((a,i)=>a+i.fatalities,0)} killed, ${list.reduce((a,i)=>a+(i.injured||0),0)} injured recorded. Click a crash for hospital details.`}
+ function showDistrict(d){reset();const l=distLayers[d];if(l){l.setStyle({fillColor:"#ffffff",color:"#0b7a75",weight:3,fillOpacity:terrain?0.18:1});map.flyToBounds(l.getBounds().pad(0.1),{duration:.7})}const list=inc.filter(i=>i.district===d);$("detail").innerHTML=`<b>${esc(d)}</b>: ${list.length} incidents, ${list.reduce((a,i)=>a+i.fatalities,0)} killed, ${list.reduce((a,i)=>a+(i.injured||0),0)} injured recorded. Click a crash for hospital details.`}
  clearAll=()=>{reset();$("detail").innerHTML=DEF;if(stateBounds)map.flyToBounds(stateBounds,{duration:.6,padding:[4,4]})};
  const rows=$("rows");
+ function setStyle(t){terrain=t;$("st-std").classList.toggle("on",!t);$("st-ter").classList.toggle("on",t);
+  Object.entries(distLayers).forEach(([d,l])=>l.setStyle(baseFor(d)));
+  if(roadsLayer){t?map.removeLayer(roadsLayer):roadsLayer.addTo(map)}
+  if(t){if(!terrainLayer){fetch("data/terrain_bounds.json").then(r=>r.json()).then(j=>{terrainLayer=L.imageOverlay("assets/terrain.png",j.bounds,{opacity:1,interactive:false});if(terrain){terrainLayer.addTo(map);terrainLayer.bringToBack()}})}else{terrainLayer.addTo(map);terrainLayer.bringToBack()}}
+  else if(terrainLayer)map.removeLayer(terrainLayer);
+  document.getElementById("map").classList.toggle("terrain",t)}
+ $("st-std").addEventListener("click",()=>setStyle(false));$("st-ter").addEventListener("click",()=>setStyle(true));
  function render(){
   document.querySelectorAll(".bar.sel").forEach(x=>x.classList.remove("sel"));
   inc=mode==="fatal"?all.filter(i=>i.fatalities>0):all.filter(i=>i.cas>=5);

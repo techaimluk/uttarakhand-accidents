@@ -551,6 +551,25 @@
   "title_hi": "नैनीताल: कार खाई में गिरी, हादसे में पांच लोगों की मौत"
  },
  {
+  "id": "2026-06-01-haridwar-bus",
+  "date": "2026-06-01",
+  "district": "Haridwar",
+  "place": "Haridwar district (road not named in headline)",
+  "lat": 29.95,
+  "lon": 78.16,
+  "loc_accuracy": "approx (district headquarters used, place not named in the report; to refine)",
+  "vehicle": "Bus of pilgrims",
+  "fatalities": 1,
+  "injured": 25,
+  "ages": null,
+  "summary": "Bus carrying pilgrims overturned on the road; one passenger died and 25 were injured.",
+  "sources": [
+   "https://pahadkasach.in/165842-2/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null
+ },
+ {
   "id": "2026-06-10-mussoorie-car",
   "date": "2026-06-10",
   "district": "Dehradun",
@@ -630,6 +649,25 @@
   "summary": "Tempo traveller fell into a ditch.",
   "sources": [
    "https://www.amarujala.com/uttarakhand/nainital/tempo-traveller-falls-into-ditch-in-ramgarh-bhowali-2026-08-14"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": null
+ },
+ {
+  "id": "2026-08-15-khurpatal-thar",
+  "date": "2026-08-15",
+  "district": "Nainital",
+  "place": "Khurpatal",
+  "lat": 29.37,
+  "lon": 79.48,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Thar (Gujarat registration)",
+  "fatalities": 0,
+  "injured": 5,
+  "ages": null,
+  "summary": "Vehicle fell into a ditch; five youths injured, no deaths reported.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/nainital/a-car-with-gujarat-registration-number-fell-into-a-ditch-in-khurpatal-nainital-2026-08-15"
   ],
   "nearest_hospital_id": null,
   "road_km": null

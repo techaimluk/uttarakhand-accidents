@@ -154,6 +154,20 @@
    "lat": 29.84,
    "lon": 79.77,
    "level": "major"
+  },
+  {
+   "id": "someshwar-hospital",
+   "name": "Someshwar hospital (named in a news item)",
+   "lat": 29.78,
+   "lon": 79.6,
+   "level": "primary"
+  },
+  {
+   "id": "bagi-chc",
+   "name": "CHC Bagi, Devprayag area (named in a news item)",
+   "lat": 30.15,
+   "lon": 78.6,
+   "level": "primary"
   }
  ],
  "helipads": [

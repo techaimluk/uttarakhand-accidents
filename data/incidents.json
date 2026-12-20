@@ -888,5 +888,79 @@
   "road_min": 37,
   "road_km_primary": 68.6,
   "road_min_primary": 110
+ },
+ {
+  "id": "2026-12-13-rishikesh-koyalghati",
+  "date": "2026-12-13",
+  "district": "Dehradun",
+  "place": "Near Koyal Ghati tiraha, Rishikesh-Haridwar road",
+  "lat": 30.08,
+  "lon": 78.25,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car (hit roadside unipole)",
+  "fatalities": 1,
+  "injured": null,
+  "ages": null,
+  "summary": "Car carrying Rishikesh councillor Devendra Kumar Prajapati and five others lost control and hit a roadside unipole; Devendra of Kumharbara was killed. Three minors among the injured. Date inferred from 'last Sunday' in a 17 Dec report; injured count not stated exactly. Case registered against the advertising firm.",
+  "sources": [
+   "https://www.nityasamacharuk.com/major-update-in-the-councillors-car-accident-case-registered-against-advertising-firm-galaxy-impact-of-a-report-by-nitya-samachar-uk/"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "पार्षद के कार हादसे में बड़ा अपडेट: विज्ञापन कंपनी गैलेक्सी के खिलाफ मुकदमा दर्ज",
+  "road_km": 2.2,
+  "road_min": 3,
+  "road_km_primary": 76.4,
+  "road_min_primary": 109
+ },
+ {
+  "id": "2026-12-17-someshwar-bus-alto",
+  "date": "2026-12-17",
+  "district": "Almora",
+  "place": "Near Power House, Someshwar tehsil",
+  "lat": 29.78,
+  "lon": 79.6,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Roadways bus and Alto car (head-on)",
+  "fatalities": 1,
+  "injured": 3,
+  "ages": [
+   61
+  ],
+  "summary": "Uttarakhand Parivahan Nigam bus and Alto car collided head-on; Harish Ram (61) of Katli village killed. Two seriously injured referred from Someshwar hospital to Almora; car driver also injured.",
+  "sources": [
+   "https://pahadkasach.in/178823-2/"
+  ],
+  "nearest_hospital_id": "someshwar-hospital",
+  "title_hi": "सोमेश्वर में रोडवेज बस और कार की टक्कर, एक की मौत, दो घायल",
+  "road_km": 36.4,
+  "road_min": 37,
+  "road_km_primary": 0.0,
+  "road_min_primary": 0
+ },
+ {
+  "id": "2026-12-17-devprayag-sumo-scooty",
+  "date": "2026-12-17",
+  "district": "Tehri Garhwal",
+  "place": "Near Tehsil Chowk, Devprayag",
+  "lat": 30.146,
+  "lon": 78.598,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Tata Sumo and scooty (head-on)",
+  "fatalities": 1,
+  "injured": 1,
+  "ages": [
+   29,
+   27
+  ],
+  "summary": "Tata Sumo heading to Srinagar hit a scooty head-on on Thursday night; Himanshu (29) of Devprayag declared dead at CHC Bagi, Naman Dobhal (27) seriously injured and referred to AIIMS.",
+  "sources": [
+   "https://pahadkasach.in/178917-2/"
+  ],
+  "nearest_hospital_id": "bagi-chc",
+  "title_hi": "देवप्रयाग: टाटा सूमो और स्कूटी की आमने सामने की टक्कर, एक युवक की मौत, एक घायल",
+  "road_km": 43.5,
+  "road_min": 69,
+  "road_km_primary": 3.3,
+  "road_min_primary": 6
  }
 ]

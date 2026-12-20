@@ -35,8 +35,8 @@ Promise.all(["incidents","facilities","state_totals","towns","roads"].map(n=>fet
   map.flyToBounds(L.latLngBounds(pts).pad(0.35),{duration:.8,maxZoom:11});
   const big=i.cas>=5;
   let t=`<b>${esc(i.place)}, ${esc(i.district)}</b> · ${esc(i.date)} · <b>${i.fatalities} killed</b>${i.injured!=null?", "+i.injured+" injured":""}<br>`;
-  t+=i._major?`<span style="color:#1c64c8">●</span> Nearest major hospital: <b>${esc(i._major.h.name)}</b>, ${i._major.d.toFixed(0)} km in a straight line (road distance pending).<br>`:"";
-  t+=i._prim?`<span style="color:#e08a00">●</span> Nearest primary/community centre in our list: <b>${esc(i._prim.h.name)}</b>, ${i._prim.d.toFixed(0)} km.<br>`:`<span style="color:#e08a00">●</span> No primary/community centre in our list near this spot yet.<br>`;
+  t+=i._major?`<span style="color:#1c64c8">●</span> Nearest major hospital: <b>${esc(i._major.h.name)}</b>, ${i._major.d.toFixed(0)} km in a straight line${i.road_km!=null?", about "+i.road_km+" km by road (~"+i.road_min+" min driving, no traffic)":" (road distance pending)"}.<br>`:"";
+  t+=i._prim?`<span style="color:#e08a00">●</span> Nearest primary/community centre in our list: <b>${esc(i._prim.h.name)}</b>, ${i._prim.d.toFixed(0)} km straight${i.road_km_primary!=null?", about "+i.road_km_primary+" km by road":""}. Our list of primary centres is still incomplete.<br>`:`<span style="color:#e08a00">●</span> No primary/community centre in our list near this spot yet.<br>`;
   t+=big?`<span class="warn">A crash this size needs a major hospital. A primary centre cannot treat many critical casualties. It could still stabilise patients, so equipping it with trauma first aid, oxygen and an ambulance would help this area.</span>`:`A primary centre with stabilising care could help in a crash of this size.`;
   $("detail").innerHTML=t}
  function showYear(y){reset();const list=inc.filter(i=>i.date.startsWith(y));Object.values(marks).forEach(m=>m.setStyle({opacity:.15,fillOpacity:.1}));list.forEach(i=>{marks[i.id].setStyle({opacity:1,fillOpacity:1});L.circle([i.lat,i.lon],{radius:5000,color:"#c92a2a",weight:2,fillOpacity:.1}).addTo(hl)});map.flyToBounds(stateBounds,{duration:.6});$("detail").innerHTML=`<b>${y}</b>: ${list.length} incidents, ${list.reduce((a,i)=>a+i.fatalities,0)} killed, ${list.reduce((a,i)=>a+(i.injured||0),0)} injured recorded. Click a crash for hospital details.`}
@@ -70,7 +70,7 @@ Promise.all(["incidents","facilities","state_totals","towns","roads"].map(n=>fet
   bars($("c-age"),[["0-17",0,17],["18-34",18,34],["35-59",35,59],["60+",60,200]].map(([l,a,b])=>{const n=ages.filter(x=>x>=a&&x<=b).length;return{l,v:n,t:n+" people"}}));
   rows.innerHTML="";
   [...inc].sort((a,b)=>b.date.localeCompare(a.date)).forEach(i=>{const m=i._major;const tr=document.createElement("tr");
-   tr.innerHTML=`<td>${esc(i.date)}</td><td>${esc(i.place)}, ${esc(i.district)}<br><small>${esc(i.summary)} Ages: ${i.ages?esc(i.ages.join(", ")):"not reported"}.</small></td><td>${i.fatalities} / ${i.injured??"?"}</td><td>${m?esc(m.h.name):"-"}</td><td>${i.road_km!=null?i.road_km+" km by road · ":"road distance pending · "}${m?m.d.toFixed(1)+" km straight":"-"}</td><td>${i.sources.map((u,n)=>`<a href="${safe(u)}" rel="noopener" target="_blank">[${n+1}]</a>`).join(" ")}</td>`;
+   tr.innerHTML=`<td>${esc(i.date)}</td><td>${esc(i.place)}, ${esc(i.district)}<br><small>${esc(i.summary)} Ages: ${i.ages?esc(i.ages.join(", ")):"not reported"}.</small></td><td>${i.fatalities} / ${i.injured??"?"}</td><td>${m?esc(m.h.name):"-"}</td><td>${i.road_km!=null?i.road_km+" km by road (~"+i.road_min+" min) · ":"road distance pending · "}${m?m.d.toFixed(1)+" km straight":"-"}</td><td>${i.sources.map((u,n)=>`<a href="${safe(u)}" rel="noopener" target="_blank">[${n+1}]</a>`).join(" ")}</td>`;
    tr.addEventListener("click",e=>{if(e.target.tagName!=="A"){window.scrollTo({top:0,behavior:"smooth"});showIncident(i)}});rows.appendChild(tr)});
   $("detail").innerHTML=DEF;
  }

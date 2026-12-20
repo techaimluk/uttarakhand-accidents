@@ -8,3 +8,5 @@ Static site (GitHub Pages). No external map or CDN dependencies.
 - `tools/collect.py` collects candidate accident posts from local news sites (WordPress API). Review candidates, then add entries to `incidents.json`.
 
 Boundaries follow the Government of India depiction. Replace `data/uttarakhand-districts.geojson` with the Survey of India file before official use.
+
+- `tools/roaddist.py` fills `road_km` / `road_min` (and `_primary` variants) using the public OSRM router. Run after adding incidents. Distances are estimates from the nearest road to an approximate crash point.

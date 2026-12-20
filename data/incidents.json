@@ -16,7 +16,10 @@
    "http://www.xinhuanet.com/english/2018-07/01/c_137293620.htm"
   ],
   "nearest_hospital_id": null,
-  "road_km": null
+  "road_km": 112.2,
+  "road_min": 152,
+  "road_km_primary": 291.8,
+  "road_min_primary": 382
  },
  {
   "id": "2018-07-19-tehri-kirgani",
@@ -44,7 +47,10 @@
    "https://www.onmanorama.com/news/india/2018/07/19/14-killed-17-injured-bus-falls-gorge-uttarakhand.html"
   ],
   "nearest_hospital_id": null,
-  "road_km": null
+  "road_km": 40.1,
+  "road_min": 62,
+  "road_km_primary": 149.2,
+  "road_min_primary": 159
  },
  {
   "id": "2021-10-31-chakrata-bayala",
@@ -63,7 +69,10 @@
    "https://www.tribuneindia.com/news/nation/13-killed-as-utility-vehicle-falls-into-gorge-in-uttarakhands-chakrata-332444/amp"
   ],
   "nearest_hospital_id": "vikasnagar-chc",
-  "road_km": null
+  "road_km": 99.3,
+  "road_min": 101,
+  "road_km_primary": 65.1,
+  "road_min_primary": 65
  },
  {
   "id": "2022-02-21-champawat-sukhidhang",
@@ -82,7 +91,10 @@
    "https://www.deccanherald.com/amp/story/india%2Fvehicle-falls-into-gorge-in-uttarakhand-14-killed-1083977.html"
   ],
   "nearest_hospital_id": "tanakpur-chc",
-  "road_km": null
+  "road_km": 55.4,
+  "road_min": 41,
+  "road_km_primary": 44.5,
+  "road_min_primary": 78
  },
  {
   "id": "2022-05-08-totaghati",
@@ -101,8 +113,11 @@
    "https://www.nityasamacharuk.com/traumatic-accident-car-fell-into-a-ditch-on-rishikesh-badrinath-road/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "दर्दनाक हादसा:ऋषिकेश-बद्रीनाथ मार्ग पर टोटाघाटी के पास खाई में गिरी कार,5 लोगों की मौके पर ही मौत…"
+  "road_km": 35.8,
+  "title_hi": "दर्दनाक हादसा:ऋषिकेश-बद्रीनाथ मार्ग पर टोटाघाटी के पास खाई में गिरी कार,5 लोगों की मौके पर ही मौत…",
+  "road_min": 43,
+  "road_km_primary": 111.9,
+  "road_min_primary": 117
  },
  {
   "id": "2022-06-05-uttarkashi-damta",
@@ -121,7 +136,10 @@
    "https://www.deccanherald.com/india/uttarkashi-bus-accident-death-toll-rises-to-26-rescue-operations-conclude-1115678.html"
   ],
   "nearest_hospital_id": null,
-  "road_km": null
+  "road_km": 84.7,
+  "road_min": 107,
+  "road_km_primary": 106.5,
+  "road_min_primary": 107
  },
  {
   "id": "2022-10-04-pauri-simdi",
@@ -141,7 +159,10 @@
    "https://business-standard.com/amp/article/current-affairs/25-killed-as-bus-carrying-marriage-party-falls-into-gorge-in-uttarakhand-122100500321_1.html"
   ],
   "nearest_hospital_id": "pauri-dh",
-  "road_km": null
+  "road_km": 44.2,
+  "road_min": 70,
+  "road_km_primary": 208.6,
+  "road_min_primary": 324
  },
  {
   "id": "2022-11-18-chamoli-urgam",
@@ -161,7 +182,10 @@
    "https://www.deccanherald.com/india/11-killed-as-vehicle-falls-into-gorge-in-uttarakhands-chamoli-1163683.html"
   ],
   "nearest_hospital_id": "joshimath-chc",
-  "road_km": null
+  "road_km": 75.4,
+  "road_min": 124,
+  "road_km_primary": 13.8,
+  "road_min_primary": 38
  },
  {
   "id": "2022-12-03-laxman-jhula",
@@ -180,8 +204,11 @@
    "https://www.nityasamacharuk.com/rishikesh-car-fell-into-a-ditch-near-laxmanjhula-1-girl-killed-3-injured/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "ऋषिकेश:लक्ष्मणझूला के पास खाई में गिरी कार 1 युवती की मौत 3 घायल"
+  "road_km": 8.7,
+  "title_hi": "ऋषिकेश:लक्ष्मणझूला के पास खाई में गिरी कार 1 युवती की मौत 3 घायल",
+  "road_min": 10,
+  "road_km_primary": 84.8,
+  "road_min_primary": 84
  },
  {
   "id": "2023-01-17-narendranagar-agarkhal",
@@ -204,8 +231,11 @@
    "https://www.nityasamacharuk.com/big-breaking-alto-car-fell-into-the-ditch-three-people-died-on-the-spot-watch-video/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "Big Breaking: खाई में गिरी ऑल्टो कार,तीन लोगों की मौके पर ही मौत,देखें वीडियो"
+  "road_km": 31.8,
+  "title_hi": "Big Breaking: खाई में गिरी ऑल्टो कार,तीन लोगों की मौके पर ही मौत,देखें वीडियो",
+  "road_min": 46,
+  "road_km_primary": 95.8,
+  "road_min_primary": 110
  },
  {
   "id": "2023-03-19-neelkanth-road",
@@ -224,8 +254,11 @@
    "https://www.nityasamacharuk.com/vehicle-going-for-neelkanth-darshan-fell-into-the-ditch-3-people-died-condition-of-10-critical/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "नीलकंठ दर्शन के लिए जा रहा वाहन खाई में गिरा 3 लोगों की हुई मौत,10 की हालत गंभीर"
+  "road_km": 12.6,
+  "title_hi": "नीलकंठ दर्शन के लिए जा रहा वाहन खाई में गिरा 3 लोगों की हुई मौत,10 की हालत गंभीर",
+  "road_min": 24,
+  "road_km_primary": 94.0,
+  "road_min_primary": 102
  },
  {
   "id": "2023-06-22-pithoragarh-munsiyari",
@@ -254,7 +287,10 @@
    "https://www.tribuneindia.com/news/nation/10-people-killed-as-car-falls-into-gorge-in-uttarakhand-519346"
   ],
   "nearest_hospital_id": "munsiyari-chc",
-  "road_km": null
+  "road_km": 126.9,
+  "road_min": 94,
+  "road_km_primary": 5.6,
+  "road_min_primary": 4
  },
  {
   "id": "2023-10-01-brahmpuri",
@@ -273,8 +309,11 @@
    "https://www.nityasamacharuk.com/accedent-head-on-collision-between-bus-and-bolero-near-brahmapuri-bolero-blown-to-pieces-8-injured-1-dead/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "Accedent:ब्रह्मपुरी के पास बस और बोलेरो की हुई आमने सामने की टक्कर,बोलेरो के उड़े परखच्चे,7 घायल 2 की मौत"
+  "road_km": 2.4,
+  "title_hi": "Accedent:ब्रह्मपुरी के पास बस और बोलेरो की हुई आमने सामने की टक्कर,बोलेरो के उड़े परखच्चे,7 घायल 2 की मौत",
+  "road_min": 4,
+  "road_km_primary": 82.1,
+  "road_min_primary": 81
  },
  {
   "id": "2024-01-08-chila-road",
@@ -293,8 +332,11 @@
    "https://www.nityasamacharuk.com/rishikesh-major-accident-on-chilla-road-four-including-two-rangers-killed-four-injured-one-missing/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "ऋषिकेश:चीला मार्ग पर हुआ बड़ा हादसा,दो रेंजर सहित चार की मौत,चार घायल,एक लापता!"
+  "road_km": 7.9,
+  "title_hi": "ऋषिकेश:चीला मार्ग पर हुआ बड़ा हादसा,दो रेंजर सहित चार की मौत,चार घायल,एक लापता!",
+  "road_min": 12,
+  "road_km_primary": 93.9,
+  "road_min_primary": 99
  },
  {
   "id": "2024-03-27-kunwawala",
@@ -313,8 +355,11 @@
    "https://www.nityasamacharuk.com/breakingkunwawala-ke-pa/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "ब्रेकिंग:कुंवावाला के पास सड़क हादसा,तीन लोगों की मौत,5 घायल,देखें सूची"
+  "road_km": 11.6,
+  "title_hi": "ब्रेकिंग:कुंवावाला के पास सड़क हादसा,तीन लोगों की मौत,5 घायल,देखें सूची",
+  "road_min": 11,
+  "road_km_primary": 52.8,
+  "road_min_primary": 53
  },
  {
   "id": "2024-11-04-almora-marchula",
@@ -334,7 +379,10 @@
    "https://scroll.in/latest/1075227/scroll_in"
   ],
   "nearest_hospital_id": "almora-dh",
-  "road_km": null
+  "road_km": 103.9,
+  "road_min": 171,
+  "road_km_primary": 147.2,
+  "road_min_primary": 219
  },
  {
   "id": "2024-11-12-dehradun-ongc",
@@ -354,7 +402,10 @@
    "https://theprint.in/india/6-students-killed-1-injured-as-car-crashes-into-truck-in-dehradun/2353241"
   ],
   "nearest_hospital_id": "doon-dh",
-  "road_km": null
+  "road_km": 4.6,
+  "road_min": 8,
+  "road_km_primary": 40.3,
+  "road_min_primary": 42
  },
  {
   "id": "2024-12-25-nainital-bhimtal-saldi",
@@ -378,7 +429,10 @@
    "https://www.tribuneindia.com/news/india/bus-falls-into-ukhand-gorge-4-dead-23-hurt"
   ],
   "nearest_hospital_id": "haldwani-stmc",
-  "road_km": null
+  "road_km": 21.0,
+  "road_min": 33,
+  "road_km_primary": 73.6,
+  "road_min_primary": 118
  },
  {
   "id": "2025-03-31-tehri-chamba-koti",
@@ -397,8 +451,11 @@
    "https://www.nityasamacharuk.com/three-deaths-including-a-teacher-resident-of-kararushesh/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "चम्बा कोटी कालोनी रोड पर खाई में गिरी कार,ऋषिकेश निवासी शिक्षक सहित तीन की मौत"
+  "road_km": 15.3,
+  "title_hi": "चम्बा कोटी कालोनी रोड पर खाई में गिरी कार,ऋषिकेश निवासी शिक्षक सहित तीन की मौत",
+  "road_min": 14,
+  "road_km_primary": 124.4,
+  "road_min_primary": 111
  },
  {
   "id": "2025-06-26-rudraprayag-alaknanda",
@@ -418,7 +475,10 @@
    "https://www.newsonair.gov.in/tempo-traveller-falls-into-alaknanda-river-in-uttarakhand-3-dead-9-missing-rescue-ops-underway"
   ],
   "nearest_hospital_id": "rudraprayag-dh",
-  "road_km": null
+  "road_km": 23.4,
+  "road_min": 47,
+  "road_km_primary": 174.7,
+  "road_min_primary": 207
  },
  {
   "id": "2025-07-15-pithoragarh-suni",
@@ -437,7 +497,10 @@
    "https://www.tribuneindia.com/news/india/eight-killed-five-injured-as-jeep-falls-into-gorge-in-uttarakhands-pithoragarh"
   ],
   "nearest_hospital_id": "pithoragarh-dh",
-  "road_km": null
+  "road_km": 56.3,
+  "road_min": 60,
+  "road_km_primary": 73.0,
+  "road_min_primary": 70
  },
  {
   "id": "2025-10-23-pavki-devi",
@@ -456,8 +519,11 @@
    "https://www.nityasamacharuk.com/a-scorpio-car-fell-into-a-ditch-near-pavki-devi-killing-three-youths-from-rishikesh-and-injuring-two-others-who-were-on-their-way-to-attend-a-wedding/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "पावकी देवी के पास स्कॉर्पियो खाई में गिरी, ऋषिकेश के तीन युवकों की मौत दो घायल, शादी समारोह में शामिल होने जा रहे थे सभी"
+  "road_km": 15.8,
+  "title_hi": "पावकी देवी के पास स्कॉर्पियो खाई में गिरी, ऋषिकेश के तीन युवकों की मौत दो घायल, शादी समारोह में शामिल होने जा रहे थे सभी",
+  "road_min": 23,
+  "road_km_primary": 91.9,
+  "road_min_primary": 97
  },
  {
   "id": "2026-04-23-tehri-chamba-nail",
@@ -484,7 +550,10 @@
    "https://theprint.in/india/8-killed-2-injured-as-vehicle-plunges-into-gorge-in-uttarakhands-tehri/2912628/"
   ],
   "nearest_hospital_id": "tehri-dh",
-  "road_km": null
+  "road_km": 15.3,
+  "road_min": 14,
+  "road_km_primary": 124.4,
+  "road_min_primary": 111
  },
  {
   "id": "2026-04-23-bhiri-kakola",
@@ -507,8 +576,11 @@
    "https://pahadkasach.in/161961-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "तेज रफ्तार कार खाई में गिरी, हादसे में तीन युवकों की मौत"
+  "road_km": 89.2,
+  "title_hi": "तेज रफ्तार कार खाई में गिरी, हादसे में तीन युवकों की मौत",
+  "road_min": 80,
+  "road_km_primary": 150.4,
+  "road_min_primary": 166
  },
  {
   "id": "2026-04-28-dhari-nainital",
@@ -527,8 +599,11 @@
    "https://pahadkasach.in/162459-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "पर्यटकों से भरी बोलेरो गहरी खाई में गिरी, चार लोगों की मौत, चार घायल"
+  "road_km": 57.2,
+  "title_hi": "पर्यटकों से भरी बोलेरो गहरी खाई में गिरी, चार लोगों की मौत, चार घायल",
+  "road_min": 88,
+  "road_km_primary": 116.8,
+  "road_min_primary": 188
  },
  {
   "id": "2026-05-21-nainital-car",
@@ -547,8 +622,11 @@
    "https://pahadkasach.in/165018-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "नैनीताल: कार खाई में गिरी, हादसे में पांच लोगों की मौत"
+  "road_km": 14.2,
+  "title_hi": "नैनीताल: कार खाई में गिरी, हादसे में पांच लोगों की मौत",
+  "road_min": 21,
+  "road_km_primary": 83.4,
+  "road_min_primary": 133
  },
  {
   "id": "2026-06-01-haridwar-bus",
@@ -567,7 +645,10 @@
    "https://pahadkasach.in/165842-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null
+  "road_km": 0.0,
+  "road_min": 0,
+  "road_km_primary": 89.8,
+  "road_min_primary": 91
  },
  {
   "id": "2026-06-10-mussoorie-car",
@@ -586,8 +667,11 @@
    "https://pahadkasach.in/166458-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "मसूरी: गहरी खाई में गिरी कार, चार लोगों की मौत"
+  "road_km": 29.4,
+  "title_hi": "मसूरी: गहरी खाई में गिरी कार, चार लोगों की मौत",
+  "road_min": 29,
+  "road_km_primary": 69.4,
+  "road_min_primary": 69
  },
  {
   "id": "2026-06-29-almora-lamgarh",
@@ -611,8 +695,11 @@
    "https://pahadkasach.in/167373-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "अल्मोड़ा: कार खाई में गिरी, चार लोगों की मौत, दो गंभीर रूप से घायल"
+  "road_km": 49.2,
+  "title_hi": "अल्मोड़ा: कार खाई में गिरी, चार लोगों की मौत, दो गंभीर रूप से घायल",
+  "road_min": 58,
+  "road_km_primary": 191.6,
+  "road_min_primary": 171
  },
  {
   "id": "2026-08-07-devprayag-bolero",
@@ -631,8 +718,11 @@
    "https://pahadkasach.in/170715-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "देवप्रयाग पौड़ी मार्ग पर बोलेरो खाई में गिरी, पांच की मौत"
+  "road_km": 42.2,
+  "title_hi": "देवप्रयाग पौड़ी मार्ग पर बोलेरो खाई में गिरी, पांच की मौत",
+  "road_min": 66,
+  "road_km_primary": 148.7,
+  "road_min_primary": 181
  },
  {
   "id": "2026-08-14-ramgarh-bhowali",
@@ -651,7 +741,10 @@
    "https://www.amarujala.com/uttarakhand/nainital/tempo-traveller-falls-into-ditch-in-ramgarh-bhowali-2026-08-14"
   ],
   "nearest_hospital_id": null,
-  "road_km": null
+  "road_km": 20.8,
+  "road_min": 34,
+  "road_km_primary": 88.4,
+  "road_min_primary": 144
  },
  {
   "id": "2026-08-15-khurpatal-thar",
@@ -670,7 +763,10 @@
    "https://www.amarujala.com/uttarakhand/nainital/a-car-with-gujarat-registration-number-fell-into-a-ditch-in-khurpatal-nainital-2026-08-15"
   ],
   "nearest_hospital_id": null,
-  "road_km": null
+  "road_km": 18.0,
+  "road_min": 23,
+  "road_km_primary": 80.1,
+  "road_min_primary": 129
  },
  {
   "id": "2026-08-19-doiwala",
@@ -689,8 +785,11 @@
    "https://pahadkasach.in/171954-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "डोईवाला में सड़क हादसा, चार लोगों की मौत, 3 गंभीर घायल"
+  "road_km": 7.4,
+  "title_hi": "डोईवाला में सड़क हादसा, चार लोगों की मौत, 3 गंभीर घायल",
+  "road_min": 9,
+  "road_km_primary": 59.2,
+  "road_min_primary": 59
  },
  {
   "id": "2026-11-17-gular-bus",
@@ -710,8 +809,11 @@
    "https://www.amarujala.com/photo-gallery/dehradun/uttarakhand-road-accidents-14-dead-36-injured-in-three-major-crashes-in-tehri-rudraprayag-and-rishikesh-2026-11-17"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "Update ऋषिकेश-बदरीनाथ हाईवे पर भीषण हादसा: गूलर पुल के पास खाई में गिरी यात्रियों से भरी बस, 9 की मौत, 25 घायल"
+  "road_km": 27.5,
+  "title_hi": "Update ऋषिकेश-बदरीनाथ हाईवे पर भीषण हादसा: गूलर पुल के पास खाई में गिरी यात्रियों से भरी बस, 9 की मौत, 25 घायल",
+  "road_min": 32,
+  "road_km_primary": 103.5,
+  "road_min_primary": 105
  },
  {
   "id": "2026-11-17-rudraprayag-bolero",
@@ -735,8 +837,11 @@
    "https://pahadkasach.in/rudr/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "रुद्रप्रयाग: बोलेरो वाहन खाई में गिरा, 4 लोगों की मौत, 6 लोग घायल"
+  "road_km": 18.6,
+  "title_hi": "रुद्रप्रयाग: बोलेरो वाहन खाई में गिरा, 4 लोगों की मौत, 6 लोग घायल",
+  "road_min": 42,
+  "road_km_primary": 131.6,
+  "road_min_primary": 213
  },
  {
   "id": "2026-11-28-pauri-rikhnikhal",
@@ -755,8 +860,11 @@
    "https://pahadkasach.in/177799-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "पौड़ी: रिखणीखाल में बड़ा सड़क हादसा, 6 महिलाओं सहित 7 लोगों की मौत"
+  "road_km": 86.8,
+  "title_hi": "पौड़ी: रिखणीखाल में बड़ा सड़क हादसा, 6 महिलाओं सहित 7 लोगों की मौत",
+  "road_min": 125,
+  "road_km_primary": 258.7,
+  "road_min_primary": 395
  },
  {
   "id": "2026-12-12-chamoli-wedding",
@@ -775,7 +883,10 @@
    "https://pahadkasach.in/178492-2/"
   ],
   "nearest_hospital_id": null,
-  "road_km": null,
-  "title_hi": "चमोली में दर्दनाक सड़क हादसा, बारात लेकर लौट रहे दूल्हा समेत 6 की मौत"
+  "road_km": 26.4,
+  "title_hi": "चमोली में दर्दनाक सड़क हादसा, बारात लेकर लौट रहे दूल्हा समेत 6 की मौत",
+  "road_min": 37,
+  "road_km_primary": 68.6,
+  "road_min_primary": 110
  }
 ]

@@ -1,5 +1,6 @@
 {
- "source": "Statewide road deaths as listed on the Uttarakhand Transport Department page (MoRTH-based) for 2016-2023; 2024 from a secondary site and not yet verified",
+ "source": "Uttarakhand Transport Department, road accident data (police-recorded, as reported to MoRTH), 2016-2024",
+ "source_url": "https://transport.uk.gov.in/road-accident-data/",
  "deaths": {
   "2016": 962,
   "2017": 942,
@@ -10,5 +11,180 @@
   "2022": 1042,
   "2023": 1054,
   "2024": 1090
+ },
+ "accidents": {
+  "2016": 1591,
+  "2017": 1603,
+  "2018": 1468,
+  "2019": 1352,
+  "2020": 1041,
+  "2021": 1405,
+  "2022": 1674,
+  "2023": 1691,
+  "2024": 1747
+ },
+ "injured": {
+  "2016": 1735,
+  "2017": 1631,
+  "2018": 1571,
+  "2019": 1457,
+  "2020": 854,
+  "2021": 1091,
+  "2022": 1613,
+  "2023": 1488,
+  "2024": 1547
+ },
+ "provisional": {
+  "2025": {
+   "deaths": 988,
+   "accidents": 1484,
+   "injured": 1728,
+   "period": "January to October 2025",
+   "source": "Uttarakhand Transport Department figures reported by The Pioneer, 18 Dec 2025",
+   "url": "https://www.pioneeredge.in/ukhand-records-spike-in-road-accidents-deaths-injuries/"
+  }
+ },
+ "district_deaths": {
+  "2017": {
+   "Champawat": 17,
+   "Dehradun": 143,
+   "Bageshwar": 4,
+   "Pithoragarh": 37,
+   "Nainital": 112,
+   "Rudraprayag": 11,
+   "Chamoli": 20,
+   "Uttarkashi": 75,
+   "Almora": 5,
+   "Tehri Garhwal": 51,
+   "Udham Singh Nagar": 251,
+   "Haridwar": 194,
+   "Pauri Garhwal": 22
+  },
+  "2018": {
+   "Champawat": 34,
+   "Dehradun": 137,
+   "Bageshwar": 10,
+   "Pithoragarh": 8,
+   "Nainital": 110,
+   "Rudraprayag": 14,
+   "Chamoli": 29,
+   "Uttarkashi": 71,
+   "Almora": 25,
+   "Tehri Garhwal": 100,
+   "Udham Singh Nagar": 226,
+   "Haridwar": 200,
+   "Pauri Garhwal": 83
+  },
+  "2019": {
+   "Champawat": 19,
+   "Dehradun": 168,
+   "Bageshwar": 4,
+   "Pithoragarh": 7,
+   "Nainital": 101,
+   "Rudraprayag": 17,
+   "Chamoli": 26,
+   "Uttarkashi": 18,
+   "Almora": 4,
+   "Tehri Garhwal": 81,
+   "Udham Singh Nagar": 206,
+   "Haridwar": 184,
+   "Pauri Garhwal": 32
+  },
+  "2020": {
+   "Champawat": 2,
+   "Dehradun": 115,
+   "Bageshwar": 2,
+   "Pithoragarh": 5,
+   "Nainital": 72,
+   "Rudraprayag": 12,
+   "Chamoli": 10,
+   "Uttarkashi": 33,
+   "Almora": 2,
+   "Tehri Garhwal": 61,
+   "Udham Singh Nagar": 188,
+   "Haridwar": 153,
+   "Pauri Garhwal": 19
+  },
+  "2021": {
+   "Champawat": 4,
+   "Dehradun": 165,
+   "Bageshwar": 8,
+   "Pithoragarh": 6,
+   "Nainital": 80,
+   "Rudraprayag": 8,
+   "Chamoli": 7,
+   "Uttarkashi": 20,
+   "Almora": 13,
+   "Tehri Garhwal": 40,
+   "Udham Singh Nagar": 230,
+   "Haridwar": 220,
+   "Pauri Garhwal": 19
+  },
+  "2022": {
+   "Champawat": 29,
+   "Dehradun": 177,
+   "Bageshwar": 5,
+   "Pithoragarh": 5,
+   "Nainital": 114,
+   "Rudraprayag": 9,
+   "Chamoli": 4,
+   "Uttarkashi": 62,
+   "Almora": 8,
+   "Tehri Garhwal": 64,
+   "Udham Singh Nagar": 259,
+   "Haridwar": 250,
+   "Pauri Garhwal": 56
+  },
+  "2023": {
+   "Dehradun": 201,
+   "Haridwar": 275,
+   "Udham Singh Nagar": 301,
+   "Nainital": 126,
+   "Tehri Garhwal": 37,
+   "Pauri Garhwal": 11,
+   "Champawat": 17,
+   "Pithoragarh": 23,
+   "Chamoli": 12,
+   "Almora": 6,
+   "Uttarkashi": 27,
+   "Rudraprayag": 11,
+   "Bageshwar": 7
+  },
+  "2024": {
+   "Dehradun": 209,
+   "Haridwar": 283,
+   "Udham Singh Nagar": 271,
+   "Nainital": 133,
+   "Tehri Garhwal": 36,
+   "Pauri Garhwal": 28,
+   "Champawat": 17,
+   "Pithoragarh": 7,
+   "Chamoli": 14,
+   "Almora": 44,
+   "Uttarkashi": 20,
+   "Rudraprayag": 23,
+   "Bageshwar": 5
+  }
+ },
+ "district_source": "Road Safety Year Books 2018, 2020-21, 2022 and 2023-24 (Transport Department / Uttarakhand Police Traffic Directorate). Each year's district figures add up to the state total.",
+ "district_source_url": "https://transport.uk.gov.in/document-category/road-safety-accident-data/",
+ "blackspots": {
+  "note": "Identified black spots by district (Transport Department list, 2025)",
+  "url": "https://cdnbbsr.s3waas.gov.in/s3250413d2982f1f83aa62a3a323cd2a87/uploads/2025/02/20250206933318774.pdf",
+  "count": {
+   "Dehradun": 49,
+   "Haridwar": 40,
+   "Udham Singh Nagar": 39,
+   "Nainital": 16,
+   "Tehri Garhwal": 7,
+   "Uttarkashi": 4,
+   "Pithoragarh": 3,
+   "Chamoli": 2,
+   "Pauri Garhwal": 2,
+   "Almora": 2,
+   "Champawat": 1,
+   "Rudraprayag": 0,
+   "Bageshwar": 0
+  }
  }
 }

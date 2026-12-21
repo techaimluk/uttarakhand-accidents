@@ -1,5 +1,103 @@
 [
  {
+  "id": "2016-05-26-chamoli-rangtoli",
+  "date": "2016-05-26",
+  "district": "Chamoli",
+  "place": "Near Rangtoli, Chamoli-Lassi road",
+  "lat": 30.4,
+  "lon": 79.3,
+  "loc_accuracy": "approx (district area; district inferred from road name)",
+  "vehicle": "Jeep",
+  "fatalities": 8,
+  "injured": 5,
+  "ages": null,
+  "summary": "Jeep fell into a gorge; 5 died at the scene, 3 on the way to hospital. Injured airlifted to Dehradun.",
+  "sources": [
+   "https://www.business-standard.com/article/news-ani/eight-killed-after-jeep-falls-in-gorge-in-uttarakhand-116052601666_1.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 11.1,
+  "road_min": 9,
+  "road_km_primary": 62.5,
+  "road_min_primary": 88
+ },
+ {
+  "id": "2016-06-24-tehri-shantakhal",
+  "date": "2016-06-24",
+  "district": "Tehri Garhwal",
+  "place": "Near Shantakhal, Ghansali-Akhori road",
+  "lat": 30.43,
+  "lon": 78.68,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Passenger vehicle",
+  "fatalities": 8,
+  "injured": 7,
+  "ages": [
+   55,
+   62,
+   42,
+   62,
+   50,
+   19,
+   22,
+   32
+  ],
+  "summary": "Vehicle fell into a 250 m gorge. Injured taken to hospital in Pilkhi.",
+  "sources": [
+   "https://www.business-standard.com/article/pti-stories/eight-killed-as-vehicle-falls-into-gorge-in-ukhand-116062401195_1.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 57.9,
+  "road_min": 54,
+  "road_km_primary": 231.1,
+  "road_min_primary": 255
+ },
+ {
+  "id": "2017-03-16-almora-bhaunkhal",
+  "date": "2017-03-16",
+  "district": "Almora",
+  "place": "Near Bhaunkhal, Bhatrojkhan-Ramnagar road",
+  "lat": 29.56,
+  "lon": 79.25,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Overloaded jeep",
+  "fatalities": 8,
+  "injured": 12,
+  "ages": null,
+  "summary": "Jeep fell into a 200 m gorge late at night. Injured taken to Ramnagar.",
+  "sources": [
+   "https://www.business-standard.com/article/pti-stories/eight-killed-as-jeep-falls-into-gorge-117031700214_1.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 69.0,
+  "road_min": 103,
+  "road_km_primary": 138.1,
+  "road_min_primary": 216
+ },
+ {
+  "id": "2017-05-23-uttarkashi-nalupani",
+  "date": "2017-05-23",
+  "district": "Uttarkashi",
+  "place": "Near Nalupani, Gangotri highway (Bhagirathi river)",
+  "lat": 30.62,
+  "lon": 78.36,
+  "loc_accuracy": "approx (stretch level)",
+  "vehicle": "Bus with pilgrims from Madhya Pradesh",
+  "fatalities": 24,
+  "injured": 8,
+  "ages": null,
+  "summary": "Bus returning from Gangotri fell into a gorge towards the Bhagirathi. Reports give 21 to 24 dead; 24 used here. Nearest care was CHC Chinyalisaur.",
+  "sources": [
+   "https://www.ibtimes.co.in/uttarakhand-least-24-dead-8-injured-bus-full-pilgrims-plunges-into-gorge-pm-modi-announces-727888",
+   "https://www.tribuneindia.com/news/archive/features/21-dead-as-bus-plunges-into-gorge-in-uttarakhand-412039"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 37.0,
+  "road_min": 41,
+  "road_km_primary": 159.6,
+  "road_min_primary": 171
+ },
+ {
   "id": "2018-07-01-pauri-dhumakot",
   "date": "2018-07-01",
   "district": "Pauri Garhwal",
@@ -51,6 +149,97 @@
   "road_min": 62,
   "road_km_primary": 149.2,
   "road_min_primary": 159
+ },
+ {
+  "id": "2018-09-03-uttarkashi-sanglai",
+  "date": "2018-09-03",
+  "district": "Uttarkashi",
+  "place": "Near Sanglai, Gangotri national highway",
+  "lat": 30.76,
+  "lon": 78.55,
+  "loc_accuracy": "approx (stretch level)",
+  "vehicle": "22-seater passenger vehicle",
+  "fatalities": 13,
+  "injured": 2,
+  "ages": null,
+  "summary": "Landslide boulders hit the vehicle and pushed it into a 200 m gorge. Two 13-year-old girls survived.",
+  "sources": [
+   "https://www.pressreader.com/india/hindustan-times-patiala/20180904/281964608599105",
+   "https://www.dailypioneer.com/2018/state-editions/14-killed-as-bus-falls-into-gorge-in-uttarkashi.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 19.5,
+  "road_min": 17,
+  "road_km_primary": 197.1,
+  "road_min_primary": 188
+ },
+ {
+  "id": "2018-11-18-uttarkashi-damta",
+  "date": "2018-11-18",
+  "district": "Uttarkashi",
+  "place": "Near Damta, Yamunotri road",
+  "lat": 30.79,
+  "lon": 78.21,
+  "loc_accuracy": "approx (stretch level)",
+  "vehicle": "Private bus",
+  "fatalities": 14,
+  "injured": 14,
+  "ages": null,
+  "summary": "Bus from Janki Chatti to Vikasnagar fell into a 150 m gorge. Six airlifted to AIIMS Rishikesh and Jolly Grant.",
+  "sources": [
+   "https://www.business-standard.com/amp/article/pti-stories/14-killed-as-bus-rolls-down-gorge-in-uttarakhand-118111800506_1.html",
+   "https://scroll.in/latest/902599/scroll_in"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 92.4,
+  "road_min": 123,
+  "road_km_primary": 111.6,
+  "road_min_primary": 121
+ },
+ {
+  "id": "2019-08-06-tehri-kangsali",
+  "date": "2019-08-06",
+  "district": "Tehri Garhwal",
+  "place": "Near Lambgaon, Pratap Nagar-Kangsali-Madan Negi road",
+  "lat": 30.47,
+  "lon": 78.47,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "School van",
+  "fatalities": 9,
+  "injured": 10,
+  "ages": null,
+  "summary": "School van taking children to school fell into a gorge. All dead were children aged 4 to 13 from Kangsali village.",
+  "sources": [
+   "https://www.outlookindia.com/national/india-news-uttarakhand-9-children-dead-10-injured-after-school-van-falls-into-gorge-in-tehri-garhwal-news-335659",
+   "https://www.onmanorama.com/news/india/2019/08/06/9-children-die-as-school-van-falls-into-gorge-in-uttarakhand.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 63.9,
+  "road_min": 73,
+  "road_km_primary": 172.4,
+  "road_min_primary": 179
+ },
+ {
+  "id": "2019-08-06-chamoli-lambagad",
+  "date": "2019-08-06",
+  "district": "Chamoli",
+  "place": "Lambagad slide zone, Badrinath highway",
+  "lat": 30.68,
+  "lon": 79.5,
+  "loc_accuracy": "approx (stretch level)",
+  "vehicle": "Bus",
+  "fatalities": 5,
+  "injured": null,
+  "ages": null,
+  "summary": "A boulder fell on a bus in the Lambagad slide zone.",
+  "sources": [
+   "https://www.asianage.com/india/all-india/060819/nine-children-among-14-dead-in-two-accidents-in-uttarakhand.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 88.5,
+  "road_min": 126,
+  "road_km_primary": 31.6,
+  "road_min_primary": 49
  },
  {
   "id": "2021-10-31-chakrata-bayala",
@@ -293,6 +482,29 @@
   "road_min_primary": 4
  },
  {
+  "id": "2023-08-20-uttarkashi-gangnani",
+  "date": "2023-08-20",
+  "district": "Uttarkashi",
+  "place": "Gangnani, Gangotri national highway",
+  "lat": 30.92,
+  "lon": 78.69,
+  "loc_accuracy": "approx (village level)",
+  "vehicle": "Bus with pilgrims from Gujarat",
+  "fatalities": 7,
+  "injured": 27,
+  "ages": null,
+  "summary": "Bus returning from Gangotri fell into a gorge. Some reports give 8 dead and 28 injured.",
+  "sources": [
+   "https://www.deccanherald.com/amp/story/india%2Futtarakhand%2Fseven-pilgrims-from-gujarat-killed-as-bus-falls-into-gorge-in-uttarakhands-uttarkashi-2654196",
+   "https://newsonair.gov.in/uttarakhand-7-killed-28-injured-after-bus-fell-into-gorge-near-gangnani"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 45.0,
+  "road_min": 32,
+  "road_km_primary": 370.9,
+  "road_min_primary": 389
+ },
+ {
   "id": "2023-10-01-brahmpuri",
   "date": "2023-10-01",
   "district": "Dehradun",
@@ -314,6 +526,29 @@
   "road_min": 4,
   "road_km_primary": 82.1,
   "road_min_primary": 81
+ },
+ {
+  "id": "2023-10-08-nainital-kaladhungi-road",
+  "date": "2023-10-08",
+  "district": "Nainital",
+  "place": "Kaladhungi road, below Nainital",
+  "lat": 29.37,
+  "lon": 79.43,
+  "loc_accuracy": "approx (stretch level)",
+  "vehicle": "School bus from Hisar, Haryana, 33 on board",
+  "fatalities": 7,
+  "injured": 26,
+  "ages": null,
+  "summary": "Tourist bus returning from Nainital fell into a gorge at night; five teachers, a child and the driver died.",
+  "sources": [
+   "https://www.tribuneindia.com/news/haryana/5-teachers-among-7-die-in-nainital-bus-mishap-551948",
+   "https://www.deccanherald.com/india/uttarakhand/6-killed-as-tourist-bus-falls-into-gorge-in-nainital-2718165"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 9.2,
+  "road_min": 18,
+  "road_km_primary": 87.3,
+  "road_min_primary": 146
  },
  {
   "id": "2024-01-08-chila-road",
@@ -360,6 +595,29 @@
   "road_min": 11,
   "road_km_primary": 52.8,
   "road_min_primary": 53
+ },
+ {
+  "id": "2024-06-15-rudraprayag-raitoli",
+  "date": "2024-06-15",
+  "district": "Rudraprayag",
+  "place": "Near Raitoli, Badrinath highway (Alaknanda river)",
+  "lat": 30.3,
+  "lon": 78.95,
+  "loc_accuracy": "approx (village level)",
+  "vehicle": "Tempo traveller with tourists from Delhi-NCR",
+  "fatalities": 15,
+  "injured": 11,
+  "ages": null,
+  "summary": "Vehicle rolled about 200 m into the Alaknanda, 4 km from Rudraprayag. Injured taken to Rudraprayag district hospital and AIIMS Rishikesh.",
+  "sources": [
+   "https://www.tribuneindia.com/news/uttarakhand/uttarakhands-rudraprayag-accident-victim-at-aiims-succumbs-to-injuries-toll-rises-to-15-631412",
+   "https://www.tribuneindia.com/news/india/minibus-falls-into-river-in-uttarakhand-14-killed-12-hurt-631170"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 34.9,
+  "road_min": 83,
+  "road_km_primary": 186.2,
+  "road_min_primary": 243
  },
  {
   "id": "2024-11-04-almora-marchula",
@@ -433,6 +691,51 @@
   "road_min": 33,
   "road_km_primary": 73.6,
   "road_min_primary": 118
+ },
+ {
+  "id": "2025-01-02-haridwar-ibrahimpur",
+  "date": "2025-01-02",
+  "district": "Haridwar",
+  "place": "Ibrahimpur cut, Delhi-Haridwar highway (Bahadarabad)",
+  "lat": 29.93,
+  "lon": 78.04,
+  "loc_accuracy": "approx (junction)",
+  "vehicle": "Car hit a parked truck",
+  "fatalities": 4,
+  "injured": 1,
+  "ages": null,
+  "summary": "Car from Rewari, Haryana, hit a truck parked by the highway. Injured taken to AIIMS Rishikesh.",
+  "sources": [
+   "https://www.latestly.com/agency-news/india-news-four-dead-one-injured-in-haridwar-road-accident-on-delhi-haridwar-highway-6535538.html"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 14.2,
+  "road_min": 18,
+  "road_km_primary": 104.0,
+  "road_min_primary": 109
+ },
+ {
+  "id": "2025-01-12-pauri-dahalchauri",
+  "date": "2025-01-12",
+  "district": "Pauri Garhwal",
+  "place": "Near Dahalchauri, Srinagar area",
+  "lat": 30.17,
+  "lon": 78.8,
+  "loc_accuracy": "approx (village level)",
+  "vehicle": "Bus with 28 passengers",
+  "fatalities": 6,
+  "injured": 22,
+  "ages": null,
+  "summary": "Bus from Pauri fell into a 100 m gorge. Injured taken to Pauri district hospital; eight referred to Srinagar.",
+  "sources": [
+   "https://telanganatoday.com/six-dead-22-injured-as-bus-falls-into-gorge-in-uttarakhands-pauri-garhwal",
+   "https://www.tribuneindia.com/news/india/5-die-17-injured-as-bus-falls-into-gorge-in-uttarakhands-pauri"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 22.8,
+  "road_min": 39,
+  "road_km_primary": 165.8,
+  "road_min_primary": 252
  },
  {
   "id": "2025-03-31-tehri-chamba-koti",
@@ -524,6 +827,29 @@
   "road_min": 23,
   "road_km_primary": 91.9,
   "road_min_primary": 97
+ },
+ {
+  "id": "2025-11-24-tehri-kunjapuri",
+  "date": "2025-11-24",
+  "district": "Tehri Garhwal",
+  "place": "Near Kunjapuri-Hindolakhal, Narendranagar",
+  "lat": 30.2,
+  "lon": 78.32,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Passenger bus",
+  "fatalities": 5,
+  "injured": 13,
+  "ages": null,
+  "summary": "Bus fell about 70 m into a ravine. Injured taken to Narendranagar hospital and AIIMS Rishikesh.",
+  "sources": [
+   "https://www.india.com/news/india/uttarakhand-tragedy-five-killed-several-injured-as-passenger-bus-plunges-into-deep-gorge-in-tehri-rescue-operation-underway-8198786/",
+   "https://www.tribuneindia.com/news/uttarakhand/5-killed-as-bus-falls-into-gorge-in-uttarakhands-tehri-rescue-operations-underway"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 30.2,
+  "road_min": 40,
+  "road_km_primary": 94.2,
+  "road_min_primary": 105
  },
  {
   "id": "2026-04-23-tehri-chamba-nail",

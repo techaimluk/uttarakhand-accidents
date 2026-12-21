@@ -1288,5 +1288,31 @@
   "road_min": 69,
   "road_km_primary": 3.3,
   "road_min_primary": 6
+ },
+ {
+  "id": "2026-12-21-rishikesh-saat-mod",
+  "date": "2026-12-21",
+  "district": "Dehradun",
+  "place": "Near Saat Mod, about 1 km before Kali Mata temple, Dehradun-Rishikesh road",
+  "lat": 30.13,
+  "lon": 78.23,
+  "loc_accuracy": "approx (road stretch level)",
+  "vehicle": "Two motorcycles (head-on)",
+  "fatalities": 2,
+  "injured": null,
+  "ages": [
+   18,
+   26
+  ],
+  "summary": "Two motorcycles collided head-on on the Dehradun-Rishikesh road in the morning; Akshat Sajwan (18) of Mohkampur and Ishaan Panwar (26) of Banjarawala, Dehradun, were killed.",
+  "sources": [
+   "https://pahadkasach.in/179017-2/"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "ऋषिकेश – देहरादून मार्ग पर दो बाइकों की टक्कर, हादसे में दो युवकों की मौत",
+  "road_km": 9.9,
+  "road_min": 9,
+  "road_km_primary": 75.3,
+  "road_min_primary": 108
  }
 ]

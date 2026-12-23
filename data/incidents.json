@@ -1392,5 +1392,33 @@
   "road_min": 9,
   "road_km_primary": 75.3,
   "road_min_primary": 108
+ },
+ {
+  "id": "2026-12-22-bageshwar-simayal",
+  "date": "2026-12-22",
+  "district": "Bageshwar",
+  "place": "Near Simayal village, Bhanar area, Shama motor road, Kapkot",
+  "lat": 29.98,
+  "lon": 79.98,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Max jeep",
+  "fatalities": 4,
+  "injured": 15,
+  "ages": [
+   12,
+   25,
+   26,
+   35
+  ],
+  "summary": "Max jeep carrying 19 people back from a puja at Alakhnath temple, Gogina, fell about 100 m into a gorge late at night; 4 died, including a 12-year-old girl. The 15 injured were taken to CHC Kapkot and 7 were referred to Bageshwar district hospital. Overloading is suspected.",
+  "sources": [
+   "https://pahadkasach.in/179176-2/"
+  ],
+  "nearest_hospital_id": "bageshwar-dh",
+  "title_hi": "बागेश्वर: मैक्स गहरी खाई में गिरी, 12 वर्षीय किशोरी सहित 4 की मौत, 15 लोग घायल",
+  "road_km": 37.7,
+  "road_min": 39,
+  "road_km_primary": 13.7,
+  "road_min_primary": 18
  }
 ]

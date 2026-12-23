@@ -168,6 +168,13 @@
    "lat": 30.15,
    "lon": 78.6,
    "level": "primary"
+  },
+  {
+   "id": "kapkot-chc",
+   "name": "CHC Kapkot (named in a news item)",
+   "lat": 29.94,
+   "lon": 79.9,
+   "level": "primary"
   }
  ],
  "helipads": [

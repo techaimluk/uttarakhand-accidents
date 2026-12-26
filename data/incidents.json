@@ -282,8 +282,8 @@
   "nearest_hospital_id": "tanakpur-chc",
   "road_km": 55.4,
   "road_min": 41,
-  "road_km_primary": 44.5,
-  "road_min_primary": 78
+  "road_km_primary": 19.1,
+  "road_min_primary": 14
  },
  {
   "id": "2022-05-08-totaghati",
@@ -1214,8 +1214,8 @@
   "title_hi": "गूगल मैप ने दिखाया गलत रास्ता: कैंची धाम जा रहे युवकों को चंपावत पहुंचाया, वहां खाई में गिरा वाहन; एक की मौत",
   "road_km": 20.4,
   "road_min": 21,
-  "road_km_primary": 92.3,
-  "road_min_primary": 117
+  "road_km_primary": 66.9,
+  "road_min_primary": 53
  },
  {
   "id": "2026-12-01-rudrapur-ring-road",
@@ -1241,8 +1241,8 @@
   "title_hi": "उत्तराखंड में दो सड़क हादसे: रुद्रप्रयाग और रुद्रपुर में 5 की मौत",
   "road_km": 30.8,
   "road_min": 35,
-  "road_km_primary": 83.1,
-  "road_min_primary": 111
+  "road_km_primary": 72.7,
+  "road_min_primary": 65
  },
  {
   "id": "2026-12-02-ukhimath-madhyamaheshwar",
@@ -1571,8 +1571,8 @@
   "title_hi": "Nainital News: खाई में गिरी पिकअप, देहरादून के चालक की मौत",
   "road_km": 20.0,
   "road_min": 32,
-  "road_km_primary": 65.2,
-  "road_min_primary": 108
+  "road_km_primary": 72.6,
+  "road_min_primary": 81
  },
  {
   "id": "2026-12-22-dehradun-raipur-child",
@@ -1623,8 +1623,8 @@
   "title_hi": "बनबसा-टनकपुर हाईवे पर हादसा, स्कॉर्पियो की टक्कर से खटीमा के दो युवकों की मौत",
   "road_km": 84.8,
   "road_min": 63,
-  "road_km_primary": 38.8,
-  "road_min_primary": 75
+  "road_km_primary": 10.7,
+  "road_min_primary": 9
  },
  {
   "id": "2026-12-23-bhagwanpur-chauli",
@@ -1725,8 +1725,8 @@
   "title_hi": "उत्तराखंड सड़क हादसा: टनकपुर-पिथौरागढ़ हाईवे पर ट्रक गहरी खाई में गिरा, चालक की मौत",
   "road_km": 55.4,
   "road_min": 41,
-  "road_km_primary": 44.5,
-  "road_min_primary": 78
+  "road_km_primary": 19.1,
+  "road_min_primary": 14
  },
  {
   "id": "2026-12-25-manglaur-pirpura",
@@ -1805,8 +1805,8 @@
   "title_hi": "ऊधमसिंह नगर: तेज रफ्तार डंपर की चपेट में आकर चौथी कक्षा के छात्र की मौत, एक गंभीर रूप से घायल",
   "road_km": 43.1,
   "road_min": 42,
-  "road_km_primary": 77.1,
-  "road_min_primary": 107
+  "road_km_primary": 78.6,
+  "road_min_primary": 70
  },
  {
   "id": "2026-12-26-ramnagar-chilkiya",
@@ -1860,5 +1860,180 @@
   "road_min": 108,
   "road_km_primary": 27.7,
   "road_min_primary": 42
+ },
+ {
+  "id": "2026-11-04-dehradun-turner-road",
+  "date": "2026-11-04",
+  "district": "Dehradun",
+  "place": "Turner Road, lane 1, Clement Town, Dehradun",
+  "lat": 30.277,
+  "lon": 77.998,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "SUV, pedestrian",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   26
+  ],
+  "summary": "An SUV coming from the ISBT side hit a man walking at the roadside at about 10:30 pm; he died. A case was registered about a month later.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/fir-lodged-in-case-of-death-of-youth-in-accident-dehradun-news-c-5-1-drn1088-1125420-2026-12-04"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "Dehradun News: हादसे में युवक की मौत के मामले में प्राथमिकी",
+  "road_km": 6.7,
+  "road_min": 11,
+  "road_km_primary": 41.8,
+  "road_min_primary": 44
+ },
+ {
+  "id": "2026-11-29-kashipur-aliganj-road",
+  "date": "2026-11-29",
+  "district": "Udham Singh Nagar",
+  "place": "Near Indian Dharmkanta, Aliganj road, Kashipur",
+  "lat": 29.19,
+  "lon": 78.97,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Canter, unidentified vehicle",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   35
+  ],
+  "summary": "An unidentified vehicle hit the driver side of a canter at about 9:30 pm. The canter driver was declared dead at the government hospital.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/canter-driver-dies-after-being-hit-by-an-unknown-vehicle-in-kashipur-2026-11-30"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "काशीपुर में सड़क हादसा: अज्ञात वाहन की टक्कर से केंटर चालक की मौत, पांच बच्चों के सिर से उठा पिता का साया",
+  "road_km": 79.6,
+  "road_min": 106,
+  "road_km_primary": 30.2,
+  "road_min_primary": 46
+ },
+ {
+  "id": "2026-11-30-vikasnagar-matak-majri",
+  "date": "2026-11-30",
+  "district": "Dehradun",
+  "place": "Between Matak Majri and Kulhal, Ballupur-Paonta highway, Vikasnagar",
+  "lat": 30.43,
+  "lon": 77.73,
+  "loc_accuracy": "approx (road stretch level)",
+  "vehicle": "Two motorcycles",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   42
+  ],
+  "summary": "Two motorcycles collided head-on at night. One rider died during treatment at the civil hospital in Paonta Sahib.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/one-person-died-in-a-head-on-collision-between-two-bikes-vikas-nagar-news-c-39-1-sdrn1026-139060-2026-12-01"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "Dehradun News: दो बाइकों की आमने-सामने भिड़ंत में एक की मौत",
+  "road_km": 36.5,
+  "road_min": 36,
+  "road_km_primary": 6.7,
+  "road_min_primary": 9
+ },
+ {
+  "id": "2026-12-02-kashipur-karanpur",
+  "date": "2026-12-02",
+  "district": "Udham Singh Nagar",
+  "place": "Near Karanpur, Kunda police station area, Kashipur",
+  "lat": 29.25,
+  "lon": 78.9,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Motorcycle, tractor-trolley",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   20
+  ],
+  "summary": "A student lost balance on his motorcycle in the morning when another motorcycle tried to overtake, and was run over by a tractor-trolley coming from behind.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/bike-rider-dies-after-being-hit-by-tractor-trolley-in-kashipur-2026-12-02"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "काशीपुर: ट्रैक्टर-ट्रॉली की चपेट में आने से बाइक सवार छात्र की मौत, पुलिस ने वाहन कब्जे में लिया",
+  "road_km": 88.9,
+  "road_min": 115,
+  "road_km_primary": 35.4,
+  "road_min_primary": 50
+ },
+ {
+  "id": "2026-12-02-bahadrabad-kaliyar-road",
+  "date": "2026-12-02",
+  "district": "Haridwar",
+  "place": "Near Kali Mata tiraha, Kaliyar road, Bahadrabad",
+  "lat": 29.92,
+  "lon": 78.04,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Scooty, truck",
+  "fatalities": 1,
+  "injured": 1,
+  "ages": [
+   25
+  ],
+  "summary": "A scooty went out of control and fell at about 11:30 am, and a truck coming from behind hit both riders. The pillion rider died on the way to hospital; the other had minor injuries. The truck driver fled.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/haridwar/youth-dies-after-falling-off-his-scooter-and-getting-struck-by-a-truck-haridwar-news-c-35-1-hrd1018-157358-2026-12-02"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "Haridwar News: स्कूटी गिरने पर ट्रक की चपेट में आया युवक, मौत",
+  "road_km": 13.2,
+  "road_min": 17,
+  "road_km_primary": 16.8,
+  "road_min_primary": 21
+ },
+ {
+  "id": "2026-12-04-sahaspur-badripur",
+  "date": "2026-12-04",
+  "district": "Dehradun",
+  "place": "Badripur, Premnagar-Vikasnagar highway",
+  "lat": 30.38,
+  "lon": 77.83,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car, scooter",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   25
+  ],
+  "summary": "A car hit a scooter while overtaking at about 11:42 am. The scooter rider died during treatment in hospital.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/youth-on-scooter-dies-after-being-hit-by-a-car-vikas-nagar-news-c-39-1-sdrn1026-139217-2026-12-06"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "Dehradun News: कार की टक्कर से स्कूटर सवार युवक की मौत, प्राथमिकी दर्ज",
+  "road_km": 24.0,
+  "road_min": 25,
+  "road_km_primary": 17.2,
+  "road_min_primary": 19
+ },
+ {
+  "id": "2026-12-06-dehradun-balliwala",
+  "date": "2026-12-06",
+  "district": "Dehradun",
+  "place": "Balliwala flyover, Dehradun",
+  "lat": 30.328,
+  "lon": 78.004,
+  "loc_accuracy": "approx (junction)",
+  "vehicle": "Thar SUV, motorcycle",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   30
+  ],
+  "summary": "A Thar SUV and a motorcycle collided head-on; police were alerted at about 2:36 am. The motorcyclist was declared dead at Coronation Hospital.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/accident-in-dehradun-thar-and-motorcycle-collide-head-on-on-balliwala-flyover-young-man-killed-2026-12-06"
+  ],
+  "nearest_hospital_id": "coronation-ddn",
+  "title_hi": "देहरादून में हादसा: बल्लीवाला फ्लाईओवर पर थार और बाइक की आमने-सामने से हुई टक्कर, युवक की मौत",
+  "road_km": 3.2,
+  "road_min": 6,
+  "road_km_primary": 36.0,
+  "road_min_primary": 37
  }
 ]

@@ -1420,5 +1420,445 @@
   "road_min": 39,
   "road_km_primary": 13.7,
   "road_min_primary": 18
+ },
+ {
+  "id": "2026-12-14-kashipur-dhakia-gulabo",
+  "date": "2026-12-14",
+  "district": "Udham Singh Nagar",
+  "place": "Dhakia Gulabo road, Kashipur",
+  "lat": 29.2,
+  "lon": 78.96,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Truck, bicycle",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   43
+  ],
+  "summary": "A truck ran over a security guard cycling home after his shift at about 8 am; he died. The driver fled with the truck.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/security-guard-crushed-to-death-by-an-out-of-control-truck-in-kashipur-2026-12-14"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "ऊधमसिंह नगर: बेकाबू ट्रक ने सुरक्षा गार्ड का सिर कुचला, दम तोड़ा; ड्यूटी से घर लौट रहे थे सुरक्षा कर्मी",
+  "road_km": 80.2,
+  "road_min": 105,
+  "road_km_primary": 28.5,
+  "road_min_primary": 43
+ },
+ {
+  "id": "2026-12-15-dehradun-old-post-office",
+  "date": "2026-12-15",
+  "district": "Dehradun",
+  "place": "Near the old post office, Dehradun",
+  "lat": 30.316,
+  "lon": 78.032,
+  "loc_accuracy": "approx (city level, exact spot not located)",
+  "vehicle": "Pickup, Alto car",
+  "fatalities": 1,
+  "injured": 1,
+  "ages": [
+   58
+  ],
+  "summary": "Pickup and Alto car collided head-on in the morning. One of the five people in the car died and one was injured.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/accident-in-dehradun-pickup-truck-and-alto-collide-near-the-old-post-office-elderly-man-killed-one-injured-2026-12-15",
+   "https://www.amarujala.com/dehradun/collision-between-a-pickup-truck-and-a-car-near-the-old-post-office-elderly-man-dies-dehradun-news-c-5-drn1008-1132884-2026-12-15"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "देहरादून में हादसा: पुराने डाकघर के पास पिकअप और अल्टो की टक्कर, बुजुर्ग की मौत, एक घायल",
+  "road_km": 2.1,
+  "road_min": 4,
+  "road_km_primary": 41.6,
+  "road_min_primary": 44
+ },
+ {
+  "id": "2026-12-15-dehradun-miyawala",
+  "date": "2026-12-15",
+  "district": "Dehradun",
+  "place": "Near Miyawala, Dehradun",
+  "lat": 30.27,
+  "lon": 78.09,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Scooty, Bullet motorcycle",
+  "fatalities": 1,
+  "injured": 2,
+  "ages": [
+   35
+  ],
+  "summary": "Scooty and Bullet motorcycle collided head-on at night. One man died and two were injured; all were taken to Doon Hospital. The headline says three injured, but the article text says two.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/dehradun-accident-near-miawala-vehicles-collided-leaving-one-person-dead-and-three-injured-2026-12-16"
+  ],
+  "nearest_hospital_id": "doon-dh",
+  "title_hi": "देहरादून: मियावाला के पास हादसा, रात में वाहनों की हुई टक्कर, एक की मौत, तीन घायल",
+  "road_km": 10.2,
+  "road_min": 11,
+  "road_km_primary": 49.3,
+  "road_min_primary": 50
+ },
+ {
+  "id": "2026-12-15-chopta-kanchulakharak",
+  "date": "2026-12-15",
+  "district": "Chamoli",
+  "place": "Near Kanchula Kharak, Chopta-Mandal road (Chamoli-Kund highway)",
+  "lat": 30.45,
+  "lon": 79.23,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car",
+  "fatalities": 1,
+  "injured": 3,
+  "ages": [
+   24
+  ],
+  "summary": "Car of four friends from Dehradun returning from Chopta fell into a gorge in the evening. They lay there overnight until police and SDRF reached them at about 4:30 am. One died; three were admitted to the district hospital in Gopeshwar.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/chamoli/accident-on-chamoli-kund-highway-car-carrying-youths-visiting-chopta-plunges-into-gorge-one-dead-2026-12-16",
+   "https://www.amarujala.com/uttarakhand/chamoli/car-carrying-young-people-visiting-chopta-falls-into-a-gorge-one-dead-three-injured-chamoli-news-c-47-1-sdrn1001-122473-2026-12-16"
+  ],
+  "nearest_hospital_id": "gopeshwar-dh",
+  "title_hi": "चमोली-कुंड हाईवे पर हादसा: चोपता घूमने आए युवकाें की कार खाई में गिरी, एक की मौत, तीन घायल",
+  "road_km": 32.7,
+  "road_min": 23,
+  "road_km_primary": 93.9,
+  "road_min_primary": 109
+ },
+ {
+  "id": "2026-12-19-jauljibi-baldhar",
+  "date": "2026-12-19",
+  "district": "Pithoragarh",
+  "place": "Kimkhola-Baldhar bend, about 2 km beyond Jauljibi, Tanakpur-Tawaghat highway",
+  "lat": 29.76,
+  "lon": 80.39,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "WagonR car",
+  "fatalities": 1,
+  "injured": 5,
+  "ages": [
+   56
+  ],
+  "summary": "WagonR car fell about 400 m into a gorge above the Kali river in the evening. The driver died and five others were injured; four were sent to CHC Dharchula and one woman to PHC Jauljibi.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/pithoragarh/car-falls-into-a-gorge-in-jauljibi-2026-12-19",
+   "https://theprint.in/india/uttarakhand-driver-killed-5-injured-as-car-plunges-into-400m-deep-gorge-in-pithoragarh/3131653/"
+  ],
+  "nearest_hospital_id": "dharchula-chc",
+  "title_hi": "पिथौरागढ़: जौलजीबी में कार खाई में गिरी, चालक की मौत; पांच लोग घायल",
+  "road_km": 66.3,
+  "road_min": 81,
+  "road_km_primary": 2.2,
+  "road_min_primary": 2
+ },
+ {
+  "id": "2026-12-19-bhimtal-jamrani",
+  "date": "2026-12-19",
+  "district": "Nainital",
+  "place": "Jamrani area, Bhimtal block",
+  "lat": 29.27,
+  "lon": 79.61,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Pickup",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   35
+  ],
+  "summary": "An empty pickup went out of control and fell into a gorge in the evening. The driver died during treatment at Sushila Tiwari Hospital, Haldwani.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/nainital/pickup-truck-falls-into-a-gorge-driver-from-dehradun-dies-haldwani-news-c-418-1-shld1006-12825-2026-12-21"
+  ],
+  "nearest_hospital_id": "haldwani-stmc",
+  "title_hi": "Nainital News: खाई में गिरी पिकअप, देहरादून के चालक की मौत",
+  "road_km": 20.0,
+  "road_min": 32,
+  "road_km_primary": 65.2,
+  "road_min_primary": 108
+ },
+ {
+  "id": "2026-12-22-dehradun-raipur-child",
+  "date": "2026-12-22",
+  "district": "Dehradun",
+  "place": "Raipur police station area, Dehradun (junction not named)",
+  "lat": 30.31,
+  "lon": 78.09,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car, scooter",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   6
+  ],
+  "summary": "A car hit a scooter that had pulled over at the roadside at about 2:30 pm. A six-year-old boy riding home from school with his mother fell and was run over. He was declared dead at a private hospital.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/accident-in-dehradun-child-falls-on-road-after-being-hit-by-a-car-and-dies-after-being-run-over-2026-12-22"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "देहरादून में दर्दनाक हादसा: मां ने स्कूटर किनारे किया, फिर भी नहीं रुकी कार, आंखों के सामने बेटे को कुचला",
+  "road_km": 6.1,
+  "road_min": 7,
+  "road_km_primary": 45.5,
+  "road_min_primary": 46
+ },
+ {
+  "id": "2026-12-22-banbasa-military-camp",
+  "date": "2026-12-22",
+  "district": "Champawat",
+  "place": "Near the military camp, Banbasa, Tanakpur-Khatima road",
+  "lat": 28.99,
+  "lon": 80.08,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Scorpio, motorcycle",
+  "fatalities": 2,
+  "injured": null,
+  "ages": [
+   35,
+   25
+  ],
+  "summary": "A Scorpio and a motorcycle collided in the evening, killing two men from Khatima. One was declared dead at the sub-district hospital in Tanakpur and the other died after referral to Khatima. Reports say a case was registered against the Scorpio driver.",
+  "sources": [
+   "https://navinsamachar.com/accident/banbasa-policemans-scorpio-2-died/",
+   "https://uttarakhandmorningpost.com/champawat-banbasa-scorpio-bike-accident-two-youths-death/"
+  ],
+  "nearest_hospital_id": "tanakpur-chc",
+  "title_hi": "बनबसा-टनकपुर हाईवे पर हादसा, स्कॉर्पियो की टक्कर से खटीमा के दो युवकों की मौत",
+  "road_km": 84.8,
+  "road_min": 63,
+  "road_km_primary": 38.8,
+  "road_min_primary": 75
+ },
+ {
+  "id": "2026-12-23-bhagwanpur-chauli",
+  "date": "2026-12-23",
+  "district": "Haridwar",
+  "place": "Near Chauli, Bhagwanpur area",
+  "lat": 29.93,
+  "lon": 77.81,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Motorcycle, pedestrian",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   59
+  ],
+  "summary": "An unidentified motorcycle hit a man on foot at about 1:30 pm. He died during treatment at Arogyam Hospital, Karaundi.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/rishikesh/elderly-man-injured-in-accident-dies-during-treatmentelderly-man-injured-in-accident-dies-during-treatment-rishikesh-news-c-5-1-drn1075-1139070-2026-12-23"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "Rishikesh News: हादसे में घायल बुजुर्ग व्यक्ति की उपचार के दौरान मौत",
+  "road_km": 36.8,
+  "road_min": 46,
+  "road_km_primary": 12.0,
+  "road_min_primary": 15
+ },
+ {
+  "id": "2026-12-24-ramnagar-pirumdara",
+  "date": "2026-12-24",
+  "district": "Nainital",
+  "place": "Near Pirumdara, Ramnagar, NH-309",
+  "lat": 29.36,
+  "lon": 79.07,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Scorpio, motorcycle",
+  "fatalities": 2,
+  "injured": null,
+  "ages": [
+   25,
+   35
+  ],
+  "summary": "A Scorpio hit two labourers from the Kunda area of Kashipur who had stopped their motorcycle at a roadside dhaba. Both were declared dead at the joint hospital in Ramnagar. The driver fled.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/nainital/two-youths-on-a-motorcycle-death-after-being-hit-by-a-scorpio-in-ramnagar-2026-12-24",
+   "https://devbhoomimedia.com/scorpio-bike-collision-on-national-highway-309-in-ramnagar-two-youths-killed-driver-flees-the-scene/",
+   "https://navinsamachar.com/accident/ramnagar-car-collided-2-friends-died/"
+  ],
+  "nearest_hospital_id": "ramnagar-joint",
+  "title_hi": "रामनगर में भीषण सड़क हादसा: चाय पीने रुके मजदूरों को तेज रफ्तार स्कॉर्पियो ने मारी टक्कर, दो युवकों की मौत",
+  "road_km": 66.2,
+  "road_min": 95,
+  "road_km_primary": 7.1,
+  "road_min_primary": 11
+ },
+ {
+  "id": "2026-12-24-yamunotri-highway-chami",
+  "date": "2026-12-24",
+  "district": "Uttarkashi",
+  "place": "Near Chami, Yamunotri highway, Naugaon area",
+  "lat": 30.74,
+  "lon": 78.09,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Utility vehicle",
+  "fatalities": 1,
+  "injured": 1,
+  "ages": [],
+  "summary": "Utility vehicle reportedly carrying goods from Vikasnagar to Mori fell into a gorge and then the Yamuna river. One man died and one was seriously injured; a third occupant was still missing when reported. The injured man got first aid at PHC Damta and was referred. The date is the report date; the article does not state the crash time.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/uttarkashi/yamunotri-highway-accident-utility-vehicle-falls-into-yamuna-river-near-chami-one-dead-injured-2026-12-24",
+   "https://dainikuttarakhand.in/2026/12/24/major-accident-in-uttarkashi-vehicle-falls-into-a-deep-gorge-and-plunges-into-the-yamuna-one-person-dead/"
+  ],
+  "nearest_hospital_id": "damta-phc",
+  "title_hi": "उत्तरकाशी: यमुनोत्री हाईवे पर चामी के पास हादसा, वाहन नदी में समाया, एक की मौत, दूसरा घायल, लापता की तलाश",
+  "road_km": 105.7,
+  "road_min": 134,
+  "road_km_primary": 17.7,
+  "road_min_primary": 31
+ },
+ {
+  "id": "2026-12-24-sukhidhang-amruband",
+  "date": "2026-12-24",
+  "district": "Champawat",
+  "place": "Amru Band near Sukhidhang, Tanakpur-Champawat highway",
+  "lat": 29.15,
+  "lon": 80.05,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Truck (dumper)",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [],
+  "summary": "A truck carrying sand towards Tanakpur went out of control at about 10 pm and fell about 50 m into a gorge, killing the driver. Reports give his age as 31 or 37.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/champawat/one-person-death-in-a-road-accident-on-the-tanakpur-pithoragarh-highway-2026-12-25",
+   "https://devbhoomimedia.com/big-news-31-year-old-kamal-joshi-killed-in-dumper-accident-on-tanakpur-champawat-road-body-recovered-from-gorge/",
+   "https://uttarakhandmorningpost.com/champawat-amru-band-dumper-accident-rescue/"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "उत्तराखंड सड़क हादसा: टनकपुर-पिथौरागढ़ हाईवे पर ट्रक गहरी खाई में गिरा, चालक की मौत",
+  "road_km": 55.4,
+  "road_min": 41,
+  "road_km_primary": 44.5,
+  "road_min_primary": 78
+ },
+ {
+  "id": "2026-12-25-manglaur-pirpura",
+  "date": "2026-12-25",
+  "district": "Haridwar",
+  "place": "Pirpura highway, Manglaur",
+  "lat": 29.8,
+  "lon": 77.87,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Motorcycle",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   35
+  ],
+  "summary": "A motorcycle went out of control and hit the road divider at about 10 pm. The rider was declared dead at the government hospital in Roorkee.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/roorkee/bike-hits-highway-divider-young-man-dies-roorkee-news-c-5-1-drn1027-1141453-2026-12-26"
+  ],
+  "nearest_hospital_id": "roorkee-govt",
+  "title_hi": "Roorkee News: हाईवे पर डिवाइडर से टकराई बाइक, युवक की मौत",
+  "road_km": 50.1,
+  "road_min": 49,
+  "road_km_primary": 8.6,
+  "road_min_primary": 13
+ },
+ {
+  "id": "2026-12-26-joshimath-karchhi",
+  "date": "2026-12-26",
+  "district": "Chamoli",
+  "place": "Near Karchhi village, Jyotirmath-Dhak-Tugasi road",
+  "lat": 30.51,
+  "lon": 79.62,
+  "loc_accuracy": "approx (village level)",
+  "vehicle": "Car",
+  "fatalities": 2,
+  "injured": 2,
+  "ages": [
+   26,
+   27,
+   27
+  ],
+  "summary": "Car carrying four tourists from Delhi fell about 200 m into a gorge in the evening while returning from Tugasi. Two were declared dead at CHC Jyotirmath; the two injured were referred to the district hospital in Gopeshwar.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/chamoli/tourist-vehicle-falls-into-gorge-near-karchhi-village-joshimath-dead-injured-people-accident-chamoli-2026-12-26",
+   "https://uttarakhandmorningpost.com/chamoli-karchhi-car-accident-sdrf-rescue-operation/"
+  ],
+  "nearest_hospital_id": "joshimath-chc",
+  "title_hi": "चमोली: ज्योतिर्मठ में दिल्ली के पर्यटकों का वाहन हुआ हादसे का शिकार, खाई में गिरने से दो की मौत, दो घायल",
+  "road_km": 76.9,
+  "road_min": 120,
+  "road_km_primary": 19.7,
+  "road_min_primary": 42
+ },
+ {
+  "id": "2026-12-26-kichha-lalpur",
+  "date": "2026-12-26",
+  "district": "Udham Singh Nagar",
+  "place": "Ring Road, Lalpur, between Kichha and Rudrapur",
+  "lat": 28.94,
+  "lon": 79.46,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Truck (reported as dumper or container)",
+  "fatalities": 1,
+  "injured": 1,
+  "ages": [
+   11
+  ],
+  "summary": "A truck hit two people heading home from school in the afternoon. A Class 4 student was run over and died at the spot; the other was seriously injured and admitted to a private hospital. Reports differ on whether they were on a motorcycle or on foot.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/class-4-student-killed-after-being-hit-by-a-speeding-dumper-truck-in-kichha-2026-12-26",
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/class-4-student-dies-after-being-run-over-by-container-trucks-wheels-rudrapur-news-c-242-1-rdp1029-151454-2026-12-27",
+   "https://devbhoomidarshan17.com/uttarakhand-news-11-year-old-aryan-killed-kichha-dumper-accident-student-labbu-seriously-injured/"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "ऊधमसिंह नगर: तेज रफ्तार डंपर की चपेट में आकर चौथी कक्षा के छात्र की मौत, एक गंभीर रूप से घायल",
+  "road_km": 43.1,
+  "road_min": 42,
+  "road_km_primary": 77.1,
+  "road_min_primary": 107
+ },
+ {
+  "id": "2026-12-26-ramnagar-chilkiya",
+  "date": "2026-12-26",
+  "district": "Nainital",
+  "place": "Naya Gaon Chilkiya, Pirumdara-Ramnagar road",
+  "lat": 29.38,
+  "lon": 79.1,
+  "loc_accuracy": "approx (village level)",
+  "vehicle": "Auto-rickshaw, scooty",
+  "fatalities": 1,
+  "injured": 3,
+  "ages": [
+   11,
+   20
+  ],
+  "summary": "A scooty and an auto-rickshaw collided head-on in the morning. The auto driver died; the scooty rider and two auto passengers, including an 11-year-old boy in critical condition, were injured.",
+  "sources": [
+   "https://dainikuttarakhand.in/2026/12/26/major-road-accident-in-ramnagar-speeding-scooter-collides-with-an-auto-rickshaw-one-youth-killed-three-injured/",
+   "https://devbhoomidarshan17.com/uttarakhand-news-fatal-road-accident-ramnagar-auto-driver-dies-3-others-injured/"
+  ],
+  "nearest_hospital_id": "ramnagar-joint",
+  "title_hi": "रामनगर में भीषण सड़क हादसा: तेज रफ्तार स्कूटी ऑटो से टकराई, एक युवक की मौत, तीन घायल",
+  "road_km": 62.6,
+  "road_min": 89,
+  "road_km_primary": 3.5,
+  "road_min_primary": 6
+ },
+ {
+  "id": "2026-12-26-kashipur-student-dumper",
+  "date": "2026-12-26",
+  "district": "Udham Singh Nagar",
+  "place": "Kashipur (exact spot not stated)",
+  "lat": 29.213,
+  "lon": 78.957,
+  "loc_accuracy": "approx (town level, exact spot not stated)",
+  "vehicle": "Dumper",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   18
+  ],
+  "summary": "An 18-year-old student returning from an exam died after being hit by a dumper; villagers blocked the road at Shaheed Chowk. Based on headlines only. The date is the report date.",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLV83VFV6cWxoeV9ua3JINUwzSUZ1MTczMDBMNjg1c0RDdl9ZV0l0ZjVyN0ZhNm9Pa1pfXzVwenF3bjhMWFU2OWVnQng3dTJMY1FSUUR4R3plMy1ZTmEwVldSSEdMUU9IRFN5VExVNWZKOXBQM1NpQi1ZTEMzbXpMdTZLX1cxWlRmX1JSajZpQUd4dHVpaTlHRC1OOC1NZ2ZjbVozZ2psY0p6RzFScGgwd0tubFpOMk5VVDNnYldjd2I?oc=5",
+   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWDN1Mkl3QkowekVyeEROYlAtNlYwMGtOU29BQUowMloyLXFvaTFvVXV0NGh5d0dId0RNTThEN210d0p2ekNJNGFRS0V4TWlfQXBjSDd6SVJuYWpaZ3dhaDcyY2prQmpZX2Q1NHZ5S0w3eE1uQThpVTNuQThHeW9xazdaX0NmaFZQX25DcWpoTlhZQ1RfNzNzS0phX3ZaSGdPdWkyZ19YRW5JbUwzX01QMGw1S2JMRm9pTHpWbk81dTVZSlR3LWFJdTVDbWZkb2FMOFJ5bmxFd0tuRDJk0gHiAUFVX3lxTE5LRVJVNElBMGlKQy1ON1ZwbHRNZldMcGtzb0hvcUctYkxJbTYxQ3hGREdNMUxhTFFIeHpCVjNtdGxaa1JtcXY3aThsY29OU0tZRnN3NGJKMnBoMmRfNF9NSTVNeFJnTkNERHluYXhkb2ZUNTFsUDFQcFFhS3NtTWJfV2RLWDJrWURTLS1IeHBaa3RaMXE1d1AyS0ctWnR1VkY5OG1hZ1E1ZlptQS1QWlBGRmQzZVFyRFczU2h6MHhnU1E4aWdjUUdSS0pYLTJtcVVTT3QxWndYaW8tRjJROXFZQXc?oc=5"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "उत्तराखंड: काशीपुर में परीक्षा देकर लौट रहे छात्र की डंपर की टक्कर से मौत, ग्रामीणों ने शहीद चौक पर लगाया जाम",
+  "road_km": 81.1,
+  "road_min": 108,
+  "road_km_primary": 27.7,
+  "road_min_primary": 42
  }
 ]

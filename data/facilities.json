@@ -175,6 +175,41 @@
    "lat": 29.94,
    "lon": 79.9,
    "level": "primary"
+  },
+  {
+   "id": "ramnagar-joint",
+   "name": "Ramdutt Joint Hospital, Ramnagar (named in a news item)",
+   "lat": 29.395,
+   "lon": 79.127,
+   "level": "primary"
+  },
+  {
+   "id": "dharchula-chc",
+   "name": "CHC Dharchula (named in a news item)",
+   "lat": 29.848,
+   "lon": 80.543,
+   "level": "primary"
+  },
+  {
+   "id": "jauljibi-phc",
+   "name": "PHC Jauljibi (named in a news item)",
+   "lat": 29.753,
+   "lon": 80.378,
+   "level": "primary"
+  },
+  {
+   "id": "damta-phc",
+   "name": "PHC Damta (named in a news item)",
+   "lat": 30.72,
+   "lon": 78.08,
+   "level": "primary"
+  },
+  {
+   "id": "roorkee-govt",
+   "name": "Government hospital, Roorkee (named in a news item)",
+   "lat": 29.867,
+   "lon": 77.89,
+   "level": "primary"
   }
  ],
  "helipads": [

@@ -5,7 +5,7 @@ Static site (GitHub Pages). No external map or CDN dependencies.
 - `data/incidents.json` incidents, each with source links. Unknown values stay null and show as "not reported".
 - `data/facilities.json` hospitals (level major or primary) and helipads. Positions are approximate until verified.
 - `data/state_totals.json` official figures from the Uttarakhand Transport Department: deaths, accidents and injured per year (2016-2024), provisional 2025, district-wise deaths 2017-2024 transcribed from the state Road Safety Year Books (each year checked to add up to the state total), and black spot counts by district. Used by the coverage chart and the Official figures tab. When a new Year Book is published, add its district table here.
-- `tools/collect.py` collects candidate accident posts from local news sites (WordPress API). Review candidates, then add entries to `incidents.json`.
+- `tools/collect.py` collects candidate accident posts from local news outlets: WordPress sites through their API (`SITES`) and RSS feeds (`FEEDS`), including Amar Ujala's 17 Uttarakhand feeds. It prints a status line for each source, so a failed source is not mistaken for one with no news. To add an outlet, add it to `SITES` or `FEEDS`. Review candidates, then add entries to `incidents.json`.
 
 Boundaries follow the Government of India depiction. Replace `data/uttarakhand-districts.geojson` with the Survey of India file before official use.
 

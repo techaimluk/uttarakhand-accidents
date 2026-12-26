@@ -1420,5 +1420,30 @@
   "road_min": 39,
   "road_km_primary": 13.7,
   "road_min_primary": 18
+ },
+ {
+  "id": "2026-12-19-pithoragarh-baldhar",
+  "date": "2026-12-19",
+  "district": "Pithoragarh",
+  "place": "Baldhar, Jauljibi-Dharchula road",
+  "lat": 29.8,
+  "lon": 80.45,
+  "loc_accuracy": "approx (road stretch between Jauljibi and Dharchula)",
+  "vehicle": "WagonR car",
+  "fatalities": 1,
+  "injured": 5,
+  "ages": [
+   56
+  ],
+  "summary": "WagonR car heading to Dharchula left the road late on Saturday night and fell about 400 m into a gorge near the Kali River; the driver, 56, died on the spot and five passengers, including Nepalese nationals, were injured.",
+  "sources": [
+   "https://theprint.in/india/uttarakhand-driver-killed-5-injured-as-car-plunges-into-400m-deep-gorge-in-pithoragarh/3131653/"
+  ],
+  "nearest_hospital_id": "pithoragarh-dh",
+  "title_hi": "पिथौरागढ़ में कार के 400 मीटर गहरी खाई में गिरने से चालक की मौत, पांच अन्य घायल",
+  "road_km": 78.0,
+  "road_min": 89,
+  "road_km_primary": 84.0,
+  "road_min_primary": 59
  }
 ]

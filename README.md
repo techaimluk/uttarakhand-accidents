@@ -14,4 +14,5 @@ Boundaries follow the Government of India depiction. Replace `data/uttarakhand-d
 ## Instructions for the daily update run
 - Include road crashes with at least one death, and also non-fatal crashes with 5 or more people injured (they feed the "Major accidents" tab; `fatalities` may be 0).
 - After adding incidents, run `python3 -I tools/roaddist.py` to fill road distances (needs router.project-osrm.org; skip and report if unreachable).
+- Confirm in the article that the crash happened in Uttarakhand: border-district feeds also carry crashes in Nepal and Uttar Pradesh.
 - Never invent values: use null for anything the article does not state.

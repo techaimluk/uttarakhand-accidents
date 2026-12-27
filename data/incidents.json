@@ -2035,5 +2035,131 @@
   "road_min": 6,
   "road_km_primary": 36.0,
   "road_min_primary": 37
+ },
+ {
+  "id": "2026-12-20-tanakpur-church",
+  "date": "2026-12-20",
+  "district": "Champawat",
+  "place": "Near a church, Tanakpur-Sitarganj highway, Tanakpur",
+  "lat": 29.07,
+  "lon": 80.1,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Car, pedestrian",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   25
+  ],
+  "summary": "A car hit a woman returning by bus from a recruitment exam in Bajpur at about 8 pm. She was taken to the sub-district hospital in Tanakpur and died on the way after being referred. The driver was taken into custody.",
+  "sources": [
+   "https://devbhoomidarshan17.com/champawat-news-today-25-year-old-varsha-dies-in-car-accident-at-tanakpur-wedding-was-scheduled-for-february/",
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2NuVEluM2I4azVNaXF0YjRrVmFqYXlLSHFyNFZpNkdTeHp0MS0tYUtpeGo2bU4wWGt0TktqXzhFUHJLcU5qZ0Yycy1nSWtIaFN3SDdDMThvdTdVeFRueFFXdGdRRUhfc1A5d0UybDBPQmRCNmJFWEdDYUJqS09OOEw0cUdjVW1FQm9LSEdFZzZPNXdHdGFQdHhvOFNJcVI3UFUyY3dZQ01SN1ZZQjJsRlY4MmVDa3U0Z0xpdFlCSkhuWGtrRzVJZGdxR3PSAdIBQVVfeXFMT2k2TG5Zdl8zWHdCbG12NVpuS05tbmhjRkFPSGFlSGh6dlFMOFgtbElqMGRmejNVMlBmbjg4Qld6QVpWMnhqQmNFaFlId05DM3czUElGb1VOODR2dzYxRnkyM0wwSXRZQjdPemdIc0RKRkhhaDJEYXU3TVpjZThDMGFFa0JDdXZuXzNoUVlsSEt4eUlORUFVd19LdXh5bDhLNXBRRkRySTVibWQ5dE5hLVdWLUk5cWoybUFEcTdjSE96aWNmdnVXdjREbk1VZi1xWmJR?oc=5"
+  ],
+  "nearest_hospital_id": "tanakpur-chc",
+  "title_hi": "टनकपुर में UKSSSC परीक्षा देकर लौट रही युवती को कार ने कुचला",
+  "road_km": 75.6,
+  "road_min": 56,
+  "road_km_primary": 1.5,
+  "road_min_primary": 2
+ },
+ {
+  "id": "2026-12-24-rudrapur-kashipur-road",
+  "date": "2026-12-24",
+  "district": "Udham Singh Nagar",
+  "place": "Kashipur Road, in front of Shriji Restaurant, Rudrapur",
+  "lat": 28.98,
+  "lon": 79.39,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Motorcycle, truck",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [],
+  "summary": "A motorcycle collided with a truck; the rider came under the truck and died at the spot. Based on a headline only; the date is the report date.",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWndrTzdtaUxPWnZHa2JEWjZuMkdhbmlwYlpGRmM1THFOeW1NOHZ5M2NtT0ZkYks1X3ZtU2twWVJITmVNb19VTkFvbzJTbmJqLUFrbVhtTEZYc2FKWi0yWDJCUTJub05iX1JHSEFZQk9JOXE5aDFlY3p0NHVkMHNQcm1zS01kLVRkVmd2ZHNnXzAwT3ZfcjIzdmlVNEtuWTc4QzZfbk5WMHh0a1g2VmtQLUhZS0NMMEkyZWZrQUhyMm9SZFV0WmMxUlBnZzVuQ3hnMzZSNEE3UGhKcHp2YXM4U9IB5gFBVV95cUxPLV91U1ZxVGltNUFiU1pTbGVidFMtWEVKdGZTNUhiQTFSY0xmMHRfT2FmR19aZkR6SHpQNWRZalhFUGI2ZkZWekJmVE9pRU5xQy1ibXh3WnRFdVBWRkZFTk9MQTQ1ei1LS2g4NWtWR3NuT1dwcTNlQUE2enZCSVJxZXB6Y2NJQWw0OERRUXVNQ1VpUkN4SFp2ZzZzc0ZEeGZvNDl6N3dCUXZ0b3AyNTNsbXlaaktKMmlfM01MUTltWWNQRzlScDljSnpWZHNTSDlPQ1A2YnNWM2Vibllubi0zWlE3eEJzUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYXNGdzRXOFVUcHRCZHBRcG9peWVkX25neVJXX29QTjdaTjZuLTRJd0k3aDZhOFZJUE0tYkwyb2otLXlVQmJSU08yc2x3V0h5enVPZk1SeTBPNEluSXNIU1VJRnJuV0xwVm1NNlVmMVo3OEJJTXk4SVFXUFhDUGNmZWRxWEZWRXVMazBvWUtzX0VobEdEUFQwVE9Id1Q1WTQ0NnBFbE9BRnh5b2luUFk0YTBQakU1aVZLQmNpdXR4dGV4R2RhRnBZZnlkcUo3RkhvQmlYbjk1dS0wcFMzVFpaWmhmVzBlRVNSeFJTZnZLRW4?oc=5"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "रुद्रपुर में बाइक ट्रक से टकराई, युवक की मौत: काशीपुर रोड पर श्रीजी रेस्टोरेंट के सामने हुआ हादसा; ट्रक के ...",
+  "road_km": 33.3,
+  "road_min": 35,
+  "road_km_primary": 71.5,
+  "road_min_primary": 65
+ },
+ {
+  "id": "2026-12-24-pithoragarh-gurauli",
+  "date": "2026-12-24",
+  "district": "Pithoragarh",
+  "place": "Gurauli Ajera, Pithoragarh",
+  "lat": 29.5829,
+  "lon": 80.2182,
+  "loc_accuracy": "approx (district town; exact spot not located)",
+  "vehicle": "Car",
+  "fatalities": 0,
+  "injured": 5,
+  "ages": [],
+  "summary": "Five people were injured in a car crash and admitted to hospital. Based on a headline only; the date is the report date.",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFZ1YXBsVnFsU0xkOHJmbkFpeUlFd3NqVk42VmVfREtJanhSTC1WbnpGcWsweGNtU21laXQ5QVpHU081dllVanVJSWFvWEYwYmNfc19CMmNpenVFNVN5dWh0ZmhsWW9kRmRaSjJQY0hkTk1OWHJycGJrSmxuYzdPM193SFp6ZTA1Y29feHhQZ2NqdDBTa29SbGFnVHlYM01tdVk2ZnFYNXRQVW9CTlZMMV9VcVNDR2FvRWdfRUxaaw?oc=5",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2c3R3dIYmhfcmpSU3I0WXpSckpTZkVQSFd6R3pkbDhnMkNCTFVmTjFLbmh2N21RNjVhRFdQY1oteFk4QTlUMnN2VkVSdldMODFOTHI3dmkwQmZNb2tmWEcycU5YZUo4SlVlbkp5bTA4MHBmRGdudDVJaHN4UHM4R0E2QkFOWXF0WmNIUExIdXFpSlJZbnFVX0FVUkJEdEk?oc=5"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "पिथौरागढ़ के गुड़ौली अजेड़ा में कार दुर्घटना, पांच लोग घायल, अस्पताल में भर्ती",
+  "road_km": 1.6,
+  "road_min": 2,
+  "road_km_primary": 63.9,
+  "road_min_primary": 79
+ },
+ {
+  "id": "2026-12-26-doiwala-degree-college",
+  "date": "2026-12-26",
+  "district": "Dehradun",
+  "place": "Near the degree college, Rishikesh Road, Doiwala",
+  "lat": 30.18,
+  "lon": 78.12,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Alto car, tractor-trolley",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   40
+  ],
+  "summary": "An Alto car collided with a tractor-trolley late on Saturday night. A police constable in the car was declared dead at Himalayan Hospital, Jolly Grant. One report places the crash near a college in Bhaniyawala, and one says police were told on Friday.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/dehradun-accident-on-rishikesh-road-car-and-tractor-collide-near-degree-college-police-officer-killed-2026-12-27",
+   "https://uttarakhandmorningpost.com/dehradun-doiwala-car-tractor-trolley-accident-constable-manish-vedwal-death/",
+   "https://devbhoomidarshan17.com/uttarakhand-news-today-police-constable-manish-vedwal-dies-doiwala-road-accident/"
+  ],
+  "nearest_hospital_id": "jollygrant",
+  "title_hi": "देहरादून: ऋषिकेश रोड पर हादसा, डिग्री कॉलेज के पास कार और ट्रैक्टर की टक्कर, पुलिसकर्मी की मौत",
+  "road_km": 7.4,
+  "road_min": 9,
+  "road_km_primary": 63.7,
+  "road_min_primary": 70
+ },
+ {
+  "id": "2026-12-27-rudrapur-rampur-road",
+  "date": "2026-12-27",
+  "district": "Udham Singh Nagar",
+  "place": "Rampur Road, Rudrapur",
+  "lat": 28.97,
+  "lon": 79.4,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Motorcycle",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   64
+  ],
+  "summary": "A motorcycle hit an elderly man, who died at the district hospital. Based on a headline only; the date is the report date.",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbkV2OXJUWE5MNEFZaXVFRThSMnBYY2d5N01SenN0M3VQNEVURlo0RzlMV3A3cURicVZpVzhXdzU0RUdlbXRwcXhMRmxCMEtoWV9leHc1ZkJHczZ0cUpfdGg3YlNBYkpLN3Zza2FZVW1yZHVvRVc4QzlENDRMSF9TWHJKN0RNT1I5OXBlc2puUHN3RnB2V2h1TTZMNU1yaDFOTUtVWE9nYUdaYVFJaGwyR3drNlBYM1VzSUhlOXFkNGpqcjVrYmVwWm1MYWtkaGlWdDZHX29WMGhHWFZjVDNMOHpnR1VJQkZSYjhiZE42MNIB9AFBVV95cUxQeURpbTlCNHNZanM0cGx0Rk1FUlFfbXppR2xULXEyZFZqQndzOEpzOF80a2xRbENBU3pqX2U2TFRsVnUzVVFIYVo3T3lYa1ZKSENmTHBya3BlM09GbjNQRmJuNXV0M3ViOHh5ZEprZWtJQmRxdkZBYm8wSVdrNXpQalVEVHA1OUMwZ0RqNU1xMWxmR3dpNTVKQlpVNEVSOXQyZWZvY3pWdXVudkQtajFrYmhSYnVjLWp2by1MZjUwR1JUTzNxTldBNEY5VWFFMHY4akJwU093b3lBb0FVVnJRMncwemx0MkVNSUxQeUlKWFJucWVX?oc=5"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "रामपुर रोड पर बाइक की टक्कर से बुजुर्ग की मौत: रुद्रपुर में 64 वर्षीय भागीरथ ने जिला अस्पताल में तोड़ा दम; ...",
+  "road_km": 36.7,
+  "road_min": 37,
+  "road_km_primary": 72.3,
+  "road_min_primary": 65
  }
 ]

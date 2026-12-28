@@ -2161,5 +2161,84 @@
   "road_min": 37,
   "road_km_primary": 72.3,
   "road_min_primary": 65
+ },
+ {
+  "id": "2026-12-27-mussoorie-chunakhal",
+  "date": "2026-12-27",
+  "district": "Dehradun",
+  "place": "Near Chunakhal (Chunakhala), Dehradun-Mussoorie road",
+  "lat": 30.43,
+  "lon": 78.08,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "SUV (Mahindra XUV300)",
+  "fatalities": 4,
+  "injured": 3,
+  "ages": [
+   35,
+   9
+  ],
+  "summary": "SUV carrying seven tourists from Faridabad, Haryana broke through roadside barricades at about 11:15 pm and fell about 200 m into a gorge. Two died on the spot and two during treatment, including a 35-year-old woman and her 9-year-old son. Three others were injured. Doon Hospital was named for treatment.",
+  "sources": [
+   "https://pahadkasach.in/179334-2/",
+   "https://pioneeredge.in/car-plunges-into-deep-gorge-near-mussoorie-four-tourists-killed/",
+   "https://www.amarujala.com/dehradun/accident-in-mussoorie-suv-plunges-into-200-meter-deep-gorge-two-dead-five-injured-2026-12-28"
+  ],
+  "nearest_hospital_id": "doon-dh",
+  "title_hi": "मसूरी: हरियाणा के पर्यटकों की कार खाई में गिरी, चार लोगों की मौत, तीन घायल",
+  "road_km": 20.8,
+  "road_min": 20,
+  "road_km_primary": 60.8,
+  "road_min_primary": 59
+ },
+ {
+  "id": "2026-12-28-lohaghat-bharatoli",
+  "date": "2026-12-28",
+  "district": "Champawat",
+  "place": "Near Bharatoli, Pithoragarh national highway, Lohaghat area",
+  "lat": 29.47,
+  "lon": 80.12,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Canter truck",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   50
+  ],
+  "summary": "A canter driver had stopped in the evening to check the tyres when the front tyre burst; he lost his balance, fell into a deep gorge and died. Two others from the vehicle were unhurt. It was carrying goods from Tanakpur towards Pithoragarh.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/champawat/driver-dies-after-canter-truck-plunges-into-a-gorge-following-a-tire-blowout-in-lohaghat-champawat-2026-12-28"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "चंपावत: कैंटर का टायर फटने से खाई में गिरा चालक, मौत; धमाके से सड़क किनारे बना पैराफिट भी टूटा",
+  "road_km": 35.8,
+  "road_min": 56,
+  "road_km_primary": 134.2,
+  "road_min_primary": 187
+ },
+ {
+  "id": "2026-12-28-dineshpur-kalarbhoj",
+  "date": "2026-12-28",
+  "district": "Udham Singh Nagar",
+  "place": "Kalarbhoj Road, Dineshpur-Rudrapur area",
+  "lat": 29.03,
+  "lon": 79.33,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Scooty",
+  "fatalities": 1,
+  "injured": 1,
+  "ages": [
+   58
+  ],
+  "summary": "A school principal from Dineshpur was riding to school with her daughter when their scooty skidded. She suffered a serious head injury and was declared dead at the district hospital; her daughter was injured.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/principal-lakshmi-devi-dies-after-her-scooter-skids-in-rudrapur-2026-12-28",
+   "https://devbhoomidarshan17.com/uttarakhand-news-dineshpur-principal-laxmi-devi-dies-road-accident-while-heading-school-udham-singh-nagar"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "रुद्रपुर: स्कूटी फिसलने से प्रधानाचार्य लक्ष्मी देवी की मौत, सिर में गंभीर चोट; साथ जा रही बेटी घायल",
+  "road_km": 34.8,
+  "road_min": 38,
+  "road_km_primary": 64.7,
+  "road_min_primary": 62
  }
 ]

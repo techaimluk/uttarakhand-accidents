@@ -1690,7 +1690,7 @@
   "vehicle": "Utility vehicle",
   "fatalities": 1,
   "injured": 1,
-  "ages": [],
+  "ages": null,
   "summary": "Utility vehicle reportedly carrying goods from Vikasnagar to Mori fell into a gorge and then the Yamuna river. One man died and one was seriously injured; a third occupant was still missing when reported. The injured man got first aid at PHC Damta and was referred. The date is the report date; the article does not state the crash time.",
   "sources": [
    "https://www.amarujala.com/uttarakhand/uttarkashi/yamunotri-highway-accident-utility-vehicle-falls-into-yamuna-river-near-chami-one-dead-injured-2026-12-24",
@@ -1714,7 +1714,7 @@
   "vehicle": "Truck (dumper)",
   "fatalities": 1,
   "injured": null,
-  "ages": [],
+  "ages": null,
   "summary": "A truck carrying sand towards Tanakpur went out of control at about 10 pm and fell about 50 m into a gorge, killing the driver. Reports give his age as 31 or 37.",
   "sources": [
    "https://www.amarujala.com/uttarakhand/champawat/one-person-death-in-a-road-accident-on-the-tanakpur-pithoragarh-highway-2026-12-25",
@@ -2073,7 +2073,7 @@
   "vehicle": "Motorcycle, truck",
   "fatalities": 1,
   "injured": null,
-  "ages": [],
+  "ages": null,
   "summary": "A motorcycle collided with a truck; the rider came under the truck and died at the spot. Based on a headline only; the date is the report date.",
   "sources": [
    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWndrTzdtaUxPWnZHa2JEWjZuMkdhbmlwYlpGRmM1THFOeW1NOHZ5M2NtT0ZkYks1X3ZtU2twWVJITmVNb19VTkFvbzJTbmJqLUFrbVhtTEZYc2FKWi0yWDJCUTJub05iX1JHSEFZQk9JOXE5aDFlY3p0NHVkMHNQcm1zS01kLVRkVmd2ZHNnXzAwT3ZfcjIzdmlVNEtuWTc4QzZfbk5WMHh0a1g2VmtQLUhZS0NMMEkyZWZrQUhyMm9SZFV0WmMxUlBnZzVuQ3hnMzZSNEE3UGhKcHp2YXM4U9IB5gFBVV95cUxPLV91U1ZxVGltNUFiU1pTbGVidFMtWEVKdGZTNUhiQTFSY0xmMHRfT2FmR19aZkR6SHpQNWRZalhFUGI2ZkZWekJmVE9pRU5xQy1ibXh3WnRFdVBWRkZFTk9MQTQ1ei1LS2g4NWtWR3NuT1dwcTNlQUE2enZCSVJxZXB6Y2NJQWw0OERRUXVNQ1VpUkN4SFp2ZzZzc0ZEeGZvNDl6N3dCUXZ0b3AyNTNsbXlaaktKMmlfM01MUTltWWNQRzlScDljSnpWZHNTSDlPQ1A2YnNWM2Vibllubi0zWlE3eEJzUQ?oc=5",
@@ -2097,7 +2097,7 @@
   "vehicle": "Car",
   "fatalities": 0,
   "injured": 5,
-  "ages": [],
+  "ages": null,
   "summary": "Five people were injured in a car crash and admitted to hospital. Based on a headline only; the date is the report date.",
   "sources": [
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFZ1YXBsVnFsU0xkOHJmbkFpeUlFd3NqVk42VmVfREtJanhSTC1WbnpGcWsweGNtU21laXQ5QVpHU081dllVanVJSWFvWEYwYmNfc19CMmNpenVFNVN5dWh0ZmhsWW9kRmRaSjJQY0hkTk1OWHJycGJrSmxuYzdPM193SFp6ZTA1Y29feHhQZ2NqdDBTa29SbGFnVHlYM01tdVk2ZnFYNXRQVW9CTlZMMV9VcVNDR2FvRWdfRUxaaw?oc=5",
@@ -2242,5 +2242,81 @@
   "road_min": 38,
   "road_km_primary": 64.7,
   "road_min_primary": 62
+ },
+ {
+  "id": "2026-12-30-vikasnagar-kunja",
+  "date": "2026-12-30",
+  "district": "Dehradun",
+  "place": "Near Kunja, Ballupur-Paonta highway",
+  "lat": 30.44,
+  "lon": 77.7,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Bus and scooter",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   40
+  ],
+  "summary": "A Himachal Pradesh roadways bus going from Rohru to Haridwar and a scooter collided head-on near Kunja. The scooter rider, a confectioner, was declared dead at hospital.",
+  "sources": [
+   "https://www.amarujala.com/dehradun/scooter-riding-confectioner-killed-after-being-hit-by-a-bus-vikas-nagar-news-c-5-1-drn1046-1144452-2026-12-30"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "बस की टक्कर से स्कूटर सवार हलवाई की मौत",
+  "road_km": 38.5,
+  "road_min": 40,
+  "road_km_primary": 8.6,
+  "road_min_primary": 12
+ },
+ {
+  "id": "2026-12-30-haldwani-bel-baba",
+  "date": "2026-12-30",
+  "district": "Nainital",
+  "place": "Near Bel Baba temple, Rampur Road, Haldwani",
+  "lat": 29.14,
+  "lon": 79.5,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Concrete mixer truck and scooty",
+  "fatalities": 1,
+  "injured": 1,
+  "ages": [
+   34
+  ],
+  "summary": "A concrete mixer truck and a scooty collided head-on at about 9 am. The rider, from Rudrapur, was declared dead at Sushila Tiwari Hospital; his father was seriously injured. The Amar Ujala headline calls the two-wheeler a bike, but its text says scooty.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/nainital/one-person-death-in-head-on-collision-between-a-concrete-mixer-truck-and-a-motorcycle-in-haldwani-2026-12-30",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlJwRDJHN0pRcnFReS1mQm1EVVg4Z05SeXBXQlBYWk5nLWlHVnlzdWluOFpkWk4wa3R5NjBWQllOdzNmMzdGM2JYQWZGVW04TG5VblduMWZlRzY4d0VCTms5Q2l3Z240T3pzYzlGOGs4d2ZZWGN0R2FzMFZiY1FKSklEVnRVSExHOTFSRzNhZm82VDFfZ1pEcXN3UGk2anZMRVE2bkVVYzRpOHdUbE01bQ?oc=5",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN1ZTSFdXTTVVSjFDdHhDQlpwTjNGc2NkRmJ3Ql9jdUw2ak1Od0U2a2ZaZFJOSVd1YjJNbFhHRmZlMlVvc21aLW1rQ21oY3YycTJIdHlxQ0I2eEF2cFo4bk9WQWtCNksxVUdkNEJIUHVxVWREcVJaRkRRTU9yd3QyZk5IbEhkcndpd08xTzJXSHVXVHMxZWtwaGNNS0F0b1VncVVQUGdncWc5VW0zb3Rpb3VkSDVUd9IBuwFBVV95cUxNMUJ1Umc2QTE5Tno2M2tDVUJSZDNOYTJRQk8wWFU0S2ZvY0VtUS02WU8zTDhuQU9JYjFkcWd5RlFnU3BxcEQ5ZTFIbUJKWXpRRWc3dHlzVkdCc1VMRVNVQ1dqdlVoZEotWEJQT0ViRGI0Yjl6U2w2SVRweUFJalVvbGVfY3VKeU1OYWJsQXJfS0htcG5qYjhNaU1fTGZXYnhaMzlHLU9QVWh5NzJ1QmpuMllsOXJHOC1XcUJZ?oc=5"
+  ],
+  "nearest_hospital_id": "haldwani-stmc",
+  "title_hi": "हल्द्वानी: मिक्सचर कैंटर और बाइक की आमने-सामने भिड़ंत, एक युवक की मौत, पिता गंभीर घायल",
+  "road_km": 12.1,
+  "road_min": 15,
+  "road_km_primary": 65.3,
+  "road_min_primary": 63
+ },
+ {
+  "id": "2026-12-30-sitarganj-malpuri",
+  "date": "2026-12-30",
+  "district": "Udham Singh Nagar",
+  "place": "Near Malpuri, Sitarganj",
+  "lat": 28.93,
+  "lon": 79.7,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Bus",
+  "fatalities": 0,
+  "injured": 14,
+  "ages": null,
+  "summary": "A passenger bus heading from Tiranga Chowk towards the UP border went out of control and overturned into a ditch, injuring 14 passengers. Passengers alleged the driver was drunk; he fled. The date is the report date.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/uncontrolled-bus-overturns-into-a-ditch-in-sitarganj-2026-12-30",
+   "https://www.amarujala.com/video/uttarakhand/udham-singh-nagar/video-bus-full-of-passengers-goes-out-of-control-and-overturns-in-a-field-in-sitarganj-2026-12-30"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "ऊधमसिंह नगर: अनियंत्रित बस खंती में पलटी, 14 घायल; चालक पर शराब पीकर वाहन चलाने का आरोप, हादसे के बाद फरार",
+  "road_km": 48.8,
+  "road_min": 48,
+  "road_km_primary": 50.1,
+  "road_min_primary": 44
  }
 ]

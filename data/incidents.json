@@ -2153,7 +2153,8 @@
   ],
   "summary": "A motorcycle hit an elderly man, who died at the district hospital. Based on a headline only; the date is the report date.",
   "sources": [
-   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbkV2OXJUWE5MNEFZaXVFRThSMnBYY2d5N01SenN0M3VQNEVURlo0RzlMV3A3cURicVZpVzhXdzU0RUdlbXRwcXhMRmxCMEtoWV9leHc1ZkJHczZ0cUpfdGg3YlNBYkpLN3Zza2FZVW1yZHVvRVc4QzlENDRMSF9TWHJKN0RNT1I5OXBlc2puUHN3RnB2V2h1TTZMNU1yaDFOTUtVWE9nYUdaYVFJaGwyR3drNlBYM1VzSUhlOXFkNGpqcjVrYmVwWm1MYWtkaGlWdDZHX29WMGhHWFZjVDNMOHpnR1VJQkZSYjhiZE42MNIB9AFBVV95cUxQeURpbTlCNHNZanM0cGx0Rk1FUlFfbXppR2xULXEyZFZqQndzOEpzOF80a2xRbENBU3pqX2U2TFRsVnUzVVFIYVo3T3lYa1ZKSENmTHBya3BlM09GbjNQRmJuNXV0M3ViOHh5ZEprZWtJQmRxdkZBYm8wSVdrNXpQalVEVHA1OUMwZ0RqNU1xMWxmR3dpNTVKQlpVNEVSOXQyZWZvY3pWdXVudkQtajFrYmhSYnVjLWp2by1MZjUwR1JUTzNxTldBNEY5VWFFMHY4akJwU093b3lBb0FVVnJRMncwemx0MkVNSUxQeUlKWFJucWVX?oc=5"
+   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbkV2OXJUWE5MNEFZaXVFRThSMnBYY2d5N01SenN0M3VQNEVURlo0RzlMV3A3cURicVZpVzhXdzU0RUdlbXRwcXhMRmxCMEtoWV9leHc1ZkJHczZ0cUpfdGg3YlNBYkpLN3Zza2FZVW1yZHVvRVc4QzlENDRMSF9TWHJKN0RNT1I5OXBlc2puUHN3RnB2V2h1TTZMNU1yaDFOTUtVWE9nYUdaYVFJaGwyR3drNlBYM1VzSUhlOXFkNGpqcjVrYmVwWm1MYWtkaGlWdDZHX29WMGhHWFZjVDNMOHpnR1VJQkZSYjhiZE42MNIB9AFBVV95cUxQeURpbTlCNHNZanM0cGx0Rk1FUlFfbXppR2xULXEyZFZqQndzOEpzOF80a2xRbENBU3pqX2U2TFRsVnUzVVFIYVo3T3lYa1ZKSENmTHBya3BlM09GbjNQRmJuNXV0M3ViOHh5ZEprZWtJQmRxdkZBYm8wSVdrNXpQalVEVHA1OUMwZ0RqNU1xMWxmR3dpNTVKQlpVNEVSOXQyZWZvY3pWdXVudkQtajFrYmhSYnVjLWp2by1MZjUwR1JUTzNxTldBNEY5VWFFMHY4akJwU093b3lBb0FVVnJRMncwemx0MkVNSUxQeUlKWFJucWVX?oc=5",
+   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdEJGSDkwU2llalRmb1ZIY1pSa2hDa2w4cVR6VGwzWkp3Wjl6QmxSUFpnRFVDLUpwZ3J5ZjhEb3dqMGFsbERPSEFKNkg5aXVEckpiU0dSNDRKVmk3QV9tTm1FNl95VmpsZUpxR2V6NFU4bkFWU3BWODlRR2tsdzlmYTNwdG1WNFhlZnpNSFZzdmZEZWlwU2tpaUNVSHl1MXNvLUZONThsUEVjeXExVTA2azR4aVJ5ZXREakdrem01Z3lTSEY4STRvUDVyRUFZUFRGdElFY2xhVl9Id9IB3wFBVV95cUxPTWl5TjNsRS0xRng5dFJqQUNQeWxaczU1NWpiZGhvZUE3b2tJV2twWV8tV2lRMnVIZmVFSHdlTmRPSkthdHNnM2YxMlVTYVVadGFFLV8yLVVwc1FJR2Z0M1FGT01sSC02NzN2SmRiRG8xbUY2NWdRMzd3TWRCTnY0OGlJby13RHdaNVFpOUdHSjV5SmhhQ1BEU1pGbHZsT1NSRUtUZndYNml0d0IwQ0ZQZTlzaHZiYmxySWhWMU81Ry1HWkNrLUpqeE1xaEw4TURTZTRZMFpMVHZ5ZUwyOUlF?oc=5"
   ],
   "nearest_hospital_id": null,
   "title_hi": "रामपुर रोड पर बाइक की टक्कर से बुजुर्ग की मौत: रुद्रपुर में 64 वर्षीय भागीरथ ने जिला अस्पताल में तोड़ा दम; ...",
@@ -2318,5 +2319,54 @@
   "road_min": 48,
   "road_km_primary": 50.1,
   "road_min_primary": 44
+ },
+ {
+  "id": "2026-10-20-laksar-bhogpur-shahpur",
+  "date": "2026-10-20",
+  "district": "Haridwar",
+  "place": "Between Bhogpur and Shahpur villages, near Shiv Farm Banganga, Laksar",
+  "lat": 29.75,
+  "lon": 78.03,
+  "loc_accuracy": "approx (town level, Laksar)",
+  "vehicle": "E-rickshaw, motorcycle",
+  "fatalities": 1,
+  "injured": null,
+  "ages": null,
+  "summary": "An e-rickshaw hit a motorcyclist from Tanda Jitpur who had stopped at the roadside at about 1 pm. He was referred to Mahant Indiresh Hospital, Dehradun, where he died during treatment. The death was reported on 31 December; the report gives the crash as 20 October without a year.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/roorkee/youth-injured-after-being-hit-by-e-rickshaw-dies-fir-registered-against-driver-roorkee-news-c-5-1-drn1027-1144653-2026-12-31"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "ई-रिक्शा की टक्कर से घायल युवक की मौत, चालक पर प्राथमिकी",
+  "road_km": 32.9,
+  "road_min": 29,
+  "road_km_primary": 22.6,
+  "road_min_primary": 22
+ },
+ {
+  "id": "2026-12-30-narendranagar-bemunda",
+  "date": "2026-12-30",
+  "district": "Tehri Garhwal",
+  "place": "Near Bemunda, Narendranagar tehsil",
+  "lat": 30.19,
+  "lon": 78.33,
+  "loc_accuracy": "approx (area level, Agrakhal)",
+  "vehicle": "Oil tanker",
+  "fatalities": 1,
+  "injured": 1,
+  "ages": [
+   30,
+   30
+  ],
+  "summary": "An oil tanker went out of control and overturned on Wednesday, reported at around 10 pm. One of the two occupants, a Haridwar district resident, died and the other was injured.",
+  "sources": [
+   "https://www.freepressjournal.in/india/uttarakhand-accident-oil-tanker-goes-out-of-control-overturns-in-tehri-district-one-killed-another-injured",
+   "https://hindi.theprint.in/india/two-people-including-a-nepali-national-died-and-three-others-were-injured-in-two-accidents-in-uttarakhand/1115858/"
+  ],
+  "nearest_hospital_id": null,
+  "road_km": 31.8,
+  "road_min": 46,
+  "road_km_primary": 93.7,
+  "road_min_primary": 115
  }
 ]

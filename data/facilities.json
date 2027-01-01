@@ -210,6 +210,13 @@
    "lat": 29.867,
    "lon": 77.89,
    "level": "primary"
+  },
+  {
+   "id": "beleshwar-chc",
+   "name": "CHC Beleshwar, Ghansali area (named in a news item)",
+   "lat": 30.41,
+   "lon": 78.62,
+   "level": "primary"
   }
  ],
  "helipads": [

@@ -1532,15 +1532,16 @@
   "lon": 80.39,
   "loc_accuracy": "approx (area level)",
   "vehicle": "WagonR car",
-  "fatalities": 1,
-  "injured": 5,
+  "fatalities": 2,
+  "injured": 4,
   "ages": [
    56
   ],
-  "summary": "WagonR car fell about 400 m into a gorge above the Kali river in the evening. The driver died and five others were injured; four were sent to CHC Dharchula and one woman to PHC Jauljibi.",
+  "summary": "WagonR car fell about 400 m into a gorge above the Kali river in the evening. The driver died and five others were injured; four were sent to CHC Dharchula and one woman to PHC Jauljibi. A later report on the magisterial inquiry gives the toll as two dead and four injured.",
   "sources": [
    "https://www.amarujala.com/uttarakhand/pithoragarh/car-falls-into-a-gorge-in-jauljibi-2026-12-19",
-   "https://theprint.in/india/uttarakhand-driver-killed-5-injured-as-car-plunges-into-400m-deep-gorge-in-pithoragarh/3131653/"
+   "https://theprint.in/india/uttarakhand-driver-killed-5-injured-as-car-plunges-into-400m-deep-gorge-in-pithoragarh/3131653/",
+   "https://www.amarujala.com/uttarakhand/pithoragarh/magisterial-inquiry-ordered-into-car-accident-pithoragarh-news-c-230-1-alm1001-150371-2026-12-31"
   ],
   "nearest_hospital_id": "dharchula-chc",
   "title_hi": "पिथौरागढ़: जौलजीबी में कार खाई में गिरी, चालक की मौत; पांच लोग घायल",
@@ -2368,5 +2369,113 @@
   "road_min": 46,
   "road_km_primary": 93.7,
   "road_min_primary": 115
+ },
+ {
+  "id": "2027-01-01-khatima-paheniya",
+  "date": "2027-01-01",
+  "district": "Udham Singh Nagar",
+  "place": "Near Paheniya toll plaza, Khatima",
+  "lat": 28.92,
+  "lon": 79.95,
+  "loc_accuracy": "approx (town level, Khatima)",
+  "vehicle": "Dumper, car",
+  "fatalities": 3,
+  "injured": 2,
+  "ages": [
+   36,
+   1
+  ],
+  "summary": "A dumper and a car going from Haldwani to Didihat collided. Kumaoni folk singer Chandraprakash, 36, his mother and his sister-in-law were declared dead at hospital. His one-year-old nephew was referred to a higher centre in serious condition and the car driver was under treatment.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/three-people-including-folk-singer-chandraprakash-death-after-being-hit-by-dumper-truck-in-khatima-2027-01-01",
+   "https://www.ibc24.in/uttarakhand/kumaoni-folk-singer-chandraprakash-dies-road-accident-uttarakhand-3876136.html",
+   "https://www.jaibharattv.com/out-of-control-dumper-truck-hits-car-three-dead-including-folk-singer-chandraprakash/"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "नववर्ष पर उत्तराखंड में हादसा: अनियंत्रित डंपर ने कार को मारी टक्कर, लोकगायक चंद्रप्रकाश समेत तीन की मौत",
+  "road_km": 99.3,
+  "road_min": 76,
+  "road_km_primary": 25.2,
+  "road_min_primary": 22
+ },
+ {
+  "id": "2027-01-01-haridwar-premnagar-canal",
+  "date": "2027-01-01",
+  "district": "Haridwar",
+  "place": "Near Prem Nagar Ashram Chowk, Kankhal, Haridwar",
+  "lat": 29.93,
+  "lon": 78.13,
+  "loc_accuracy": "approx (area level)",
+  "vehicle": "Car",
+  "fatalities": 2,
+  "injured": null,
+  "ages": [
+   39,
+   31
+  ],
+  "summary": "A Delhi-registered car heading from Haridwar towards Delhi broke the roadside railing and fell into a small canal. Two friends from Meerut, one of them an advocate, were found dead inside on Friday morning. One report puts the crash late on Thursday night, 31 December.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/haridwar/accident-in-haridwar-on-new-year-car-from-delhi-falls-into-canal-two-young-men-died-2027-01-01",
+   "https://hindi.theprint.in/india/uttarakhand-two-people-including-an-advocate-died-after-their-car-fell-into-a-small-canal-in-haridwar-2/1118209/",
+   "https://www.amarujala.com/uttar-pradesh/meerut/up-two-youths-from-meerut-die-in-haridwar-their-bodies-are-found-trapped-inside-a-car-2027-01-01",
+   "https://www.aajtak.in/india/news/story/haridwar-car-falls-canal-two-delhi-residents-dead-ntc-mnrd-smsr-2736116-2027-01-01"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "नए साल पर हरिद्वार में हादसा: प्रेम नगर आश्रम के पास दिल्ली की कार नहर में गिरी, अधिवक्ता समेत दो की मौत",
+  "road_km": 4.0,
+  "road_min": 5,
+  "road_km_primary": 26.3,
+  "road_min_primary": 33
+ },
+ {
+  "id": "2026-12-31-rudrapur-parle-chowk",
+  "date": "2026-12-31",
+  "district": "Udham Singh Nagar",
+  "place": "Near Parle Chowk, Ring Road, Rudrapur",
+  "lat": 28.98,
+  "lon": 79.4,
+  "loc_accuracy": "approx (town level)",
+  "vehicle": "Motorcycle, unidentified vehicle",
+  "fatalities": 1,
+  "injured": null,
+  "ages": [
+   27
+  ],
+  "summary": "An unidentified vehicle hit a motorcyclist between about 11 pm and midnight and he died at the spot. He worked at a SIDCUL factory and was returning from a friend's home. The date is inferred from the report of 1 January.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/udham-singh-nagar/motorcyclist-killed-after-being-hit-by-an-unidentified-vehicle-in-rudrapur-2027-01-01",
+   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNlpkTFpURUtfRmxrMm5KUURYY08yanB3bmRHWHZ5c2tycVpIODBNUkJXVnctQWNtNVA1aVd2Wkh0UFVGSUxNWXdnYlZPZ2pTVm1LUjBydGZsU0FuWE1IaTl2WXQ0NEticXZZWElncDVmUm9PQmN0SElNTEZrQmdPNG4yeGlDaGtGZ09zQ296eDI0VjRGZnJHTGI3cXFfS1g4anpRQXNCU3dqWk9xc3I5Ymt5WEEwa0lIYWppSWdKWHZCM0VvS0wwVmRYZjhoM0o0SzlVWEk2V1Z0Tjd3S3ZF0gHkAUFVX3lxTFBBSURrRDRiSURKT3l4ZmxYeEhBU0U0RW1PWWpsd3VJeW5LRVBhdG1sMlZUUjZlSmNwV0VQMzM3SFlGalJHamFBT3hyOFVPWEVGS2RuV3ZsYnJROTNCY0FnWlR2aXB3WDNWVXhYR0o2WVFiTG1HZmdCaFkzU1h2enNPLUlqM1FXVmtzRTlwWnZyQ0lWeElkMFEwYUNyT1psMkFxRm50bWV4TFVRbHBPNXRpRzA4WFhzT0pwYUlCZHU1TWR2VmpVVG8tRG96MmFuOENkTDVtamEyZWJ3MFdzT0ZqcjhkNw?oc=5"
+  ],
+  "nearest_hospital_id": null,
+  "title_hi": "ऊधमसिंह नगर: अज्ञात वाहन की टक्कर से बाइक सवार युवक की मौत, परिजनों में कोहराम",
+  "road_km": 30.8,
+  "road_min": 35,
+  "road_km_primary": 72.7,
+  "road_min_primary": 65
+ },
+ {
+  "id": "2027-01-01-ghansali-devath",
+  "date": "2027-01-01",
+  "district": "Tehri Garhwal",
+  "place": "Near Devath, Ghansali-Ghuttu road",
+  "lat": 30.47,
+  "lon": 78.7,
+  "loc_accuracy": "approx (road level, between Ghansali and Ghuttu)",
+  "vehicle": "Bolero",
+  "fatalities": 0,
+  "injured": 9,
+  "ages": null,
+  "summary": "A Bolero carrying villagers of Kangra home from a Pandav Leela performance at Gangi skidded off the road. About nine people were injured, two or three of them seriously, and were taken to Beleshwar hospital. One headline puts the number injured at 11.",
+  "sources": [
+   "https://www.amarujala.com/uttarakhand/tehri/tehri-accident-vehicle-carrying-villagers-returning-from-watching-pandav-leela-skidded-near-devth-2027-01-01",
+   "https://www.etvbharat.com/hi/state/several-villagers-are-injured-in-bolero-accident-on-ghansali-ghuttu-road-at-tehri-uts27010106768",
+   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSHpUZm55a0dUNkxZWFVhQTVJek1IdFpBcWRyZjN1MDJlTkpHMzZaWDcxRXhyaHNCQVo2VnpnbEJmcm05aXZ6WGdncnZtZDBEN0l2b010X29ob2w2SDdLdTFVTG9Xdk50T2xXR0pzcXQxZEphVkY5Q0M5emNycVlqQ04yVW01YXV2ZzVid285alNQb1F0RGpaTVJHSzhDYTI0MjdQdkRLTVNnZm13VFJnaWZJdWpaUHR3b01XWGdMTVNjTEJPQjNyeVVvaXViOFQyNzJWZkg0VnRKUC1ZRC1NRmRaemFxUdIB6wFBVV95cUxPemFVQVFjQ2ROblVzUXZyZVc3S2RGcU4xLXFjRmd0MEMwd1k2TjVqQ1JxT0t0RFd5YkNlSmZaVEdlbDVpd2ZmaHFBOTVMNWtUYmZzeWtjVjhESWVNbzM3T0dZUWdxVTdJdlZ3UDU4ZEE2a05ocTVpbUlaOFJfLV80NHI2SDFsYUwxQS15V0oxeGdkYjN1TlhMb0ZYTXVBTFpTclhSR0xuTW12WWZ1eXNRNFZoRXR0Q28xTU9QQTRrNUgzbU84ZEo5OXRQczE5NHZfUXBlOFNvYVYwOWEtdEJMNEgwRXVOUjBKWG5n?oc=5"
+  ],
+  "nearest_hospital_id": "beleshwar-chc",
+  "title_hi": "टिहरी: पांडव लीला देखकर लौट रहे ग्रामीणों का वाहन देवठ के पास फिसला, 9 लोग घायल; तीन गंभीर",
+  "road_km": 73.8,
+  "road_min": 79,
+  "road_km_primary": 30.3,
+  "road_min_primary": 42
  }
 ]
